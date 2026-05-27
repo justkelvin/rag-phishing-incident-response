@@ -1,0 +1,1551 @@
+source_id,title,organization,url,source_type,year_or_last_updated,local_file,topic_tags,text,char_count,word_count
+src001,Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile (NIST SP 800-61r3),National Institute of Standards and Technology (NIST),https://doi.org/10.6028/NIST.SP.800-61r3,Government Standard,2025,src001_nist_incident_response_rev3.txt,"incident response, cybersecurity risk management, CSF 2.0, incident handling, incident management, incident recovery, continuous monitoring","2. Incident Response as Part of Cybersecurity Risk Management
+
+This section explains the fundamental concepts of incident response as an integral part of cybersecurity risk management. Section 2.1 explores the incident response life cycle and proposes a new life cycle model based on CSF 2.0 Functions. Section 2.2 discusses incident response roles and responsibilities both inside and outside an organization. Finally, Section 2.3 briefly examines incident response policies, processes, and procedures.
+
+2.1. Incident Response Life Cycle Model
+
+At that time, incidents were relatively rare, the scope of most incidents was narrow and well-defined, and incident response and recovery was usually completed within a day or two. Under those conditions, it was realistic to treat incident response as a separate set of activities performed by a separate team of personnel and to depict all incident response activities as part of a circular life cycle. Formal post-incident activities would identify needed improvements and feed them into the preparation stage, thus starting the cycle again. Incident response activities were typically intermittent rather than continuous.
+
+However, the current state of incident response has greatly changed since then. Today, incidents occur frequently and cause far more damage. Recovering from them often takes weeks or months due to their breadth, complexity, and dynamic nature. Incident response is now considered a critical part of cybersecurity risk management that should be integrated across organizational operations. The lessons learned during incident response should often be shared as soon as they are identified, not delayed until after recovery concludes. Continuous improvement is increasingly necessary for all facets of cybersecurity risk management in order to keep up with modern threats.
+
+Fig. 2 shows a high-level incident response life cycle model based on the six CSF 2.0 Functions, which organize cybersecurity outcomes at their highest level:
+• Govern (GV): The organization’s cybersecurity risk management strategy, expectations, and policy are established, communicated, and monitored.
+• Identify (ID): The organization’s current cybersecurity risks are understood.
+• Protect (PR): Safeguards to manage the organization’s cybersecurity risks are used.
+• Detect (DE): Possible cybersecurity attacks and compromises are found and analyzed.
+• Respond (RS): Actions regarding a detected cybersecurity incident are taken.
+• Recover (RC): Assets and operations affected by a cybersecurity incident are restored.
+
+All six Functions have vital roles in incident response. Govern, Identify, and Protect help organizations prevent some incidents, prepare to handle incidents that do occur, reduce the impact of those incidents, and improve incident response and cybersecurity risk management practices based on lessons learned. Detect, Respond, and Recover help organizations discover, manage, prioritize, contain, eradicate, and recover from cybersecurity incidents, as well as perform incident reporting, notification, and other incident-related communications.
+
+Regardless of the incident response life cycle framework or model used, every organization should take incident response into consideration throughout their cybersecurity risk management activities.
+
+***
+
+3.2. Incident Response Recommendations and Considerations
+
+DE.CM (Continuous Monitoring): Assets are monitored to find anomalies, indicators of compromise, and other potentially adverse events.
+• R1: Continuous monitoring for unauthorized activity, deviations from expected activity, and changes in security posture should involve the following types of assets at all times: networks and network services; computing hardware and software, runtime environments, and their data; the physical environment; personnel activity and technology usage; and external service provider activities.
+• C1: Consider using cyber threat information with continuous monitoring to help identify potentially malicious activities that may have otherwise been considered benign.
+• R2: Tune the continuous monitoring technologies to reduce false positives and false negatives to acceptable levels.
+• R1 (DE.CM-01): Monitoring should include wired and wireless networks, network communications and flows, network services (e.g., DNS and BGP), and the presence of unauthorized or rogue networks within facilities.
+• R1 (DE.CM-03): Monitoring personnel activity and technology usage should include anomalous user activity or unusual patterns of activity, authentication and logical access attempts, and the use of deception technology.
+• R1 (DE.CM-09): Monitor email, web, file sharing, collaboration services, and other common attack vectors to detect malware, phishing, data leaks, exfiltration, and other adverse events.
+• R2 (DE.CM-09): Monitor authentication attempts to identify attacks against credentials and unauthorized credential use.
+• R4 (DE.CM-09): Monitor hardware and software, including cybersecurity protection mechanisms, for signs of tampering, failure, or compromise.
+
+DE.AE (Adverse Event Analysis): Anomalies, indicators of compromise, and other potentially adverse events are analyzed to characterize the events and detect cybersecurity incidents.
+• N1: Adverse event analysis involves studying the data on potentially adverse events collected by continuous monitoring to find possible attacks and compromises and declaring when an incident has occurred so as to initiate incident response activities.
+• R1: The volume of potentially adverse events to be analyzed is generally quite high, so organizations should rely on technical solutions that filter large event datasets down to a subset that is suitable for human viewing and analysis.
+• R2: Organizations should strive to find incidents earlier in the attack life cycle and take a proactive approach to incident detection and response.
+• R1 (DE.AE-02): Use tools (e.g., security information and event management [SIEM]; security orchestration, automation, and response [SOAR]) to continuously monitor log events for known malicious and suspicious activity and to generate reports on their findings.
+• R2 (DE.AE-02): Utilize up-to-date CTI in log analysis tools to improve detection accuracy and characterize threat actors, their methods, and indicators of compromise.
+• R1 (DE.AE-03): Constantly transfer the log data generated by other sources to a relatively small number of log servers.
+• R2 (DE.AE-03): Use event correlation technology (e.g., SIEM, SOAR) to gather pieces of related data captured by multiple sources.
+• R1 (DE.AE-08): Apply incident criteria to known and assumed characteristics of analyzed activity, and consider known false positives to determine whether an incident should be declared.
+
+RS.MA (Incident Management): Responses to detected cybersecurity incidents are managed.
+• N1: Incident management involves overseeing responses to all incidents and shifting priorities and resources as needed. Evaluating the overall risk from an incident and applying the appropriate prioritization are perhaps the most critical decision points in the incident response process.
+• R1: Because of resource limitations, incidents should not be handled on a first-come, first-served basis.
+• R2: Incident triage, prioritization, escalation, and elevation and decisions regarding when to initiate recovery processes should all be based on a set of risk evaluation factors. This set can range from simple to incredibly complex, depending on the needs and maturity of an organization.
+• R1 (RS.MA-02): Perform a preliminary review of a new incident report to verify that a cybersecurity incident has occurred, then estimate the severity of the incident and the level of urgency needed to respond to it.
+• R3 (RS.MA-03): Select incident response strategies for active incidents by balancing the need to quickly recover from an incident with the need to observe the attacker or conduct a more thorough investigation. Every response strategy decision has trade-offs. For example, a strategy that supports observing the attacker’s behavior or conducting a more thorough investigation may be at odds with the need to quickly return to normal operations.
+• R1 (RS.MA-05): Apply incident recovery criteria to known and assumed characteristics of the incident to determine when an incident’s recovery processes should be initiated.
+
+RS.AN (Incident Analysis): Investigations are conducted to ensure effective response and support forensics and recovery activities.
+• N1: The Incident Analysis Category focuses on investigating, determining, and documenting what has happened during an incident, as well as how and why it happened.
+• R1 (RS.AN-03): Determine the sequence of events that have occurred during the incident and which assets and resources were involved in each of those events.
+• R2 (RS.AN-03): Attempt to determine what vulnerabilities, threats, and threat actors were directly or indirectly involved in the incident.
+• R3 (RS.AN-03): Analyze the incident to find the underlying or systemic root causes.
+• R1 (RS.AN-06): Safeguard the confidentiality and integrity of incident response records, and ensure that only authorized personnel have access.
+• R1 (RS.AN-07): Collect and retain evidence from an incident in accordance with the organization’s evidence preservation procedures and data retention policies, and consider factors such as the possibility of prosecution, and the cost of retaining the data and the hardware and software needed to access the data in the future.
+• R1 (RS.AN-08): Look for indicators of compromise, evidence of persistence, and other signs of an incident on both the assets known to be targeted and other potential targets. Skipping this activity or performing it in a superficial way may cause underestimation of the incident’s magnitude, thus allowing the incident to continue indefinitely on other targets without the organization’s knowledge or monitoring.
+
+RS.CO (Incident Response Reporting and Communication): Response activities are coordinated with internal and external stakeholders, as required by laws, regulations, or policies.
+• N1: Incident response reporting and communication activities tend to fall into four categories: Incident coordination, Incident notification, Public communication, and Incident information sharing.
+• R3 (RS.CO-02): Perform notifications in compliance with the current incident notification-related laws and regulations that pertain to the organization’s sectors, geographic locations, customer locations, and any other characteristics that apply to the organization.
+• R1 (RS.CO-03): Securely share information with stakeholders consistent with the organization’s response plans and information sharing agreements, including contracts with suppliers.
+
+RS.MI (Incident Mitigation): Activities are performed to prevent expansion of an event and mitigate its effects.
+• N1: Containment refers to preventing the expansion of an incident. Containment can prevent additional damage and avoid overwhelming the organization’s resources. Most incidents require some form of containment.
+• C1 (RS.MI-01): Consider configuring cybersecurity technologies (e.g., antivirus software) and the cybersecurity features of other technologies (e.g., operating systems, network infrastructure devices) to automatically perform some containment actions, like quarantining malware, transferring a compromised endpoint to an isolated remediation network, or halting the execution of an infected container.
+• R1 (RS.MI-01): Allow incident handlers to manually select and perform containment actions instead of or in addition to automated containment measures.
+• N1 (RS.MI-02): Eradication refers to mitigating an incident’s effects. After containment, eradication may be necessary to eliminate persistence mechanisms and entry points, such as deleting malware, disabling breached user accounts, and identifying and mitigating all exploited vulnerabilities.
+• R1 (RS.MI-02): Identify all affected hosts and services within the organization so that all flaws and weaknesses can be remediated.
+
+RC (Recover): Assets and operations affected by a cybersecurity incident are restored.
+• N1: During incident recovery, personnel restore systems to normal operations, confirm that the systems are functioning normally, and (if applicable) remediate vulnerabilities to prevent similar incidents.
+• N2: Recovery operations include restoring systems from clean backups, rebuilding systems, replacing compromised files with clean versions, installing patches, changing passwords, and tightening security controls. In intrusions where the threat actor is highly sophisticated and the full scope of their tactics is not revealed, it may be necessary to go as far as replacing the hardware (e.g., bare metal) of all of the compromised systems.
+• R1 (RC.RP-03): Check restoration assets for indicators of compromise, file corruption, and other integrity issues before use.
+• R1 (RC.RP-05): Check restored assets for indicators of compromise, and remediate the root causes of the incident before production use.
+• R2 (RC.RP-05): Verify the correctness and adequacy of the restoration actions taken before putting a restored system online.",13255,1867
+src002,Phishing Guidance: Stopping the Attack Cycle at Phase One,"Cybersecurity and Infrastructure Security Agency (CISA), National Security Agency (NSA), Federal Bureau of Investigation (FBI), Multi-State Information Sharing & Analysis Center (MS-ISAC)",https://www.cisa.gov/resources-tools/resources/phishing-guidance-stopping-attack-cycle-phase-one,Joint Government Advisory,2023,src002_cisa_phishing_guidance.txt,"phishing mitigation, credential theft, malware protection, multi-factor authentication, incident response, DMARC, SMB cybersecurity","PHISHING TO OBTAIN LOGIN CREDENTIALS
+
+DEFINITION
+
+In phishing attacks used to obtain login credentials, Malicious actors pose as trustworthy sources (e.g., colleagues, acquaintances, or organizations) to lure victims into providing their login credentials. Malicious actors can use the compromised credentials (e.g., usernames and passwords) to gain access to enterprise networks or protected resources, such as email accounts.
+
+EXAMPLE TECHNIQUES
+
+To obtain login credentials, malicious actors commonly:
+
+• Impersonate supervisors, trusted colleagues, or IT personnel to send targeted emails to deceive employees into providing their login credentials.
+• Use smartphones or tablets, along with short message system (SMS), to send text messages or chats in platforms such as Slack, Teams, Signal, WhatsApp, or Facebook Messenger to lure users into divulging their login credentials.
+• Use voice over internet protocol (VoIP) to easily spoof caller identification (ID) which takes advantage of public trust in the security of phone services, especially landline phones.
+
+Multi-factor authentication (MFA) can reduce the ability of malicious actors using compromised credentials for initial access. Despite this, if weak forms of MFA are enabled, malicious actors can still obtain access through phishing and other techniques. Instances of weak MFA implementation include the following:
+
+• Accounts using MFA without Fast Identity Online (FIDO) MFA or Public Key Infrastructure (PKI)-based MFA enabled. These forms of MFA- are susceptible to malicious actors using compromised legitimate credentials to authenticate as the user in legitimate login portals.
+• Push-notification MFA without number matching. Malicious actors can send a multitude of approve or deny “push requests” until a user either accepts the request, often by accident or in frustration. Thus, malicious actors may authenticate with the compromised user’s credentials, if they do not have number matching enabled.
+• SMS or voice MFA. Malicious actors can convince cellular carrier representatives to transfer control of a user’s phone number to receive any SMS or call-based MFA codes. Malicious actors may also deceive users by sending an email containing a link to a malicious website that mimics a company’s legitimate login portal. The user submits their username, password, and the 6-digit code MFA, which the actors then receive to authenticate as the user in the legitimate login portal.
+
+MALWARE-BASED PHISHING
+
+DEFINITION
+
+In malware-based phishing attacks, Malicious actors pose as trustworthy sources (e.g., colleagues, acquaintances, or organizations) to lure a victim into interacting with a malicious hyperlink or opening an email attachment to execute malware on host systems.
+
+EXAMPLE TECHNIQUES
+
+To execute malware on host systems, malicious actors commonly:
+
+• Send malicious hyperlinks or attachments that cause a user to download malware, facilitating initial access, information stealing, damage or disruption to systems or services, and/or the escalation of account privileges.
+• Use smartphone or tablet apps, along with SMS, to send text messages or chats in collaboration platforms (i.e., Slack, Teams, Signal, WhatsApp, iMessage, and Facebook Messenger) to lure users into interacting with a malicious hyperlink or attachment that executes malware.
+
+MITIGATIONS
+
+PROTECTING LOGIN CREDENTIALS
+
+CISA, NSA, FBI, and MS-ISAC recommend organizations implement the following to reduce the likelihood of successful login credential phishing:
+
+• Implement user training on social engineering and phishing attacks. Regularly educate users on identifying suspicious emails and links, not interacting with those suspicious items, and the importance of reporting instances of opening suspicious emails, links, attachments, or other potential lures.
+• Enable Domain-based Message Authentication, Reporting, and Conformance (DMARC) for received emails.
+• Ensure DMARC is set to “reject” for sent emails. This provides robust protection against other users receiving emails that impersonate a domain.
+• Implement internal mail and messaging monitoring. Monitoring internal mail and messaging traffic to identify suspicious activity is essential as users may be phished from outside the targeted network or without the knowledge of the organizational security team. Establish a baseline of normal network traffic and scrutinize any deviations.
+• Harden credentials by:
+ - Implementing FIDO or PKI-based MFA. These forms of MFA are phishing resistant and resilient against the threats listed in previous sections. If an organization that uses mobile push-notification based MFA is unable to implement phishing-resistant MFA, use number matching to mitigate MFA fatigue.
+ - Prioritizing phishing-resistant MFA for administrator and privileged user accounts, such as those with access to e-discovery tools or broad access to customer or financial data.
+ - Implementing centralized logins around a Single Sign On (SSO) program. SSO is a user lifecycle management mechanism that—among other benefits—can reduce the chance of users being socially engineered to give up their login credentials, especially when paired with MFA or phishing-resistant MFA.
+• Review MFA lockout and alert settings and track denied (or attempted) MFA logins.
+
+PREVENTING MALWARE EXECUTION
+
+CISA, NSA, FBI, and MS-ISAC recommend organizations implement the following to reduce the likelihood of successful malware execution following phishing attacks:
+
+• Incorporate denylists at the email gateway and enable firewall rules to prevent successful malware deployment.
+• Use denylists to block known malicious domains, URLs, and IP addresses as well as file extensions such as .scr, .exe, .pif, and .cpl and mislabeled file extensions (e.g., a .exe file that is labeled as a .doc file.)
+• Restrict MacOS and Windows users from having administrative rights.
+• Implement the principle of least privilege (PoLP) when administering user accounts, and only allow designated administrator accounts to be used for administrative purposes.
+• Implement application allowlists, which are security controls that enumerate application components authorized to be present within a network based on a defined baseline.
+• Block macros by default.
+• Implement remote browser isolation (RBI) solutions that prevent malware propagation through quarantining the malware sample upon user execution.
+• Set up a self-serve app store where customers can install approved apps and block apps and executables from other sources.
+
+SMALL- AND MEDIUM-SIZED BUSINESSES (SMBs) OR ORGANIZATIONS
+
+CISA, NSA, FBI, and MS-ISAC recommend that small- and medium-sized organizations with limited resources prioritize the following best practices to protect network resources from prevalent phishing threats:
+
+• User phishing awareness training: Implement a standard anti-phishing training program and require employees to review phishing training material annually.
+• Enable MFA: Activating a strong MFA is the best way that small businesses can protect their internet facing business accounts from phishing related threats.
+• Implement strong password policies to authenticate users. These passwords must adhere to a password strength policy which requires minimum character length, numbers, special characters, and case sensitivity, along with prohibiting users from recycling previously used passwords.
+• Implement DNS filtering or firewall denylists to block known malicious sites.
+• Implement anti-virus solutions to mitigate malware and to stop malware from executing if a malicious hyperlink or attachment from an email is opened.
+• Implement file restriction policies that prevent malicious high risk file extensions e.g., .exe or .scr from being downloaded and executed.
+• Ensure that software applications are set to automatically update so that network software is always upgraded to the latest version.
+• Enable safe web browsing policies so that employees can only access websites that are needed for daily business operations.
+• Implement a secure virtual private network (VPN) with MFA enabled.
+• Consider migrating to managed cloud-based email services from reputable third-party vendors.
+
+INCIDENT RESPONSE
+
+If an organization identifies compromised credentials and/or successful malware from phishing activity, remediate the activity by:
+
+1. Re-provisioning suspected or confirmed compromised user accounts to prevent malicious actors from maintaining continued access to the environment.
+2. Auditing account access following a confirmed phishing incident to ensure malicious actors no longer have access to the initially impacted account.
+3. Isolating the affected workstation after the detection of a phishing attack. This helps stop the executed malware from spreading further into the organization’s network.
+4. Analyzing the malware. After isolating the affected workstation(s), have the malware analyzed by a team that specializes in malware analysis.
+5. Eradicating the malware. Eradicate the malware from the network so other workstations within the organization’s networks can no longer be negatively impacted by the executed malware.
+6. Restore systems to normal operations and confirm they are functioning properly. The main challenges at this phase are confirming that remediation has been successful, rebuilding systems, reconnecting networks, as well as correcting misconfigurations.",9423,1346
+src003,Recognize and Report Phishing,Cybersecurity and Infrastructure Security Agency (CISA),https://www.cisa.gov/secure-our-world/recognize-and-report-phishing,Government Cybersecurity Guidance,2025,src003_cisa_recognize_report_phishing.txt,"phishing, social engineering, cyber hygiene, recognize phishing, reporting phishing, CISA Secure Our World","Recognize and Report Phishing
+Avoid phishing with these simple tips.
+
+Don’t Take the Bait
+Phishing occurs when criminals try to get us to open harmful links, emails or attachments that could request our personal information or infect our devices. Phishing messages or “bait” usually come in the form of an email, text, direct message on social media or phone call. These messages are often designed to look like they come from a trusted person or organization, to get us to respond.
+
+Stay Safe with Three Simple Tips
+1. Recognize
+Look for these common signs:
+
+Urgent or emotionally appealing language, especially messages that claim dire consequences for not responding immediately
+Requests to send personal and financial information
+Untrusted shortened URLs
+Incorrect email addresses or links, like amazan.com
+A common sign used to be poor grammar or misspellings although in the era of artificial intelligence (AI) some emails will now have perfect grammar and spelling, so look out for the other signs.
+
+2. Resist
+If you suspect phishing, resist the temptation to click on links or attachments that seem too good to be true and may be trying to access your personal information. Instead, report the phish to protect yourself and others. Typically, you’ll find options to report near the person
+
+3. Delete
+Delete the message. Don’t reply or click on any attachment or link, including any “unsubscribe” link. Just delete.
+If a message looks suspicious, it's probably phishing.
+However, if you think it could be real, don't click on any link or call any number in the message. Look up another way to contact the company or person directly:
+Go to the company's website and capture their contact information from the verified website. Search for the site in your web browser or type the address yourself if you’re sure you know it.
+Use another way to reach the person to confirm whether they contacted you. For example, if you get a strange message from your friend on Facebook, and you have their phone number, text or call them to ask if they sent the message.",2060,344
+src004,Small organisations guide to cyber security,National Cyber Security Centre (NCSC),https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security,Government Cybersecurity Guidance,2025,src004_ncsc_small_orgs_cyber_security.txt,"small business cybersecurity, data backup, device security, password security, two-step verification, phishing, passkeys, UK NCSC","Small organisations guide to cyber security
+Protect your business with the NCSC’s cyber security tips on backups, protecting your devices and accounts, and spotting scams.
+
+Pages
+Small organisations guide to cyber security
+1. Backing up your data
+2. Protecting your devices
+3. Secure your email
+4. Secure your important online accounts
+5. Spotting cyber attacks
+Page 1 of 6
+
+There are 5.5 million small organisations in the UK with between 0 and 49 employees. And while we’re all familiar with the high-profile cyber attacks on M&S and Jaguar Land Rover, small businesses are just as likely to experience online crime as larger ones.
+
+5.5m
+small organisations in the UK
+
+In other words, if you think your business is too small to be a target, think again. In fact, 1 in 2 small businesses suffer a cyber incident every year.
+
+50%
+of small businesses suffer a cyber incident every year
+
+By working through the recommendations in this guidance - many of which can be completed in as little as 5 minutes - you’re much less likely to suffer a cyber attack. You don’t need to be a technical expert, and it could save you time, money, and even your organisation’s reputation.
+
+Finally, don’t leave the responsibility for cyber security with a single person. Every member of the team should realise that cyber security is everyone’s business.
+
+1. Backing up your data
+Most organisations in the UK rely on digital technology to function. This is why you should make a copy (also known as a backup) of all the data that your business needs to operate. This could include your website, emails, invoicing, documents, presentations, contacts and customer information.
+
+If you lose access to your data, you can restore a copy of it from the backup. This can either be stored online (using services like iCloud, Google Drive and OneDrive) or on an external device like a USB stick or external hard drive.
+
+How might you lose access to your data?
+A ransomware attack (or other type of virus) may ‘lock’ your data so you can’t access it
+Your device might be lost, stolen, or stop working
+You might have a new device and need to copy existing data on to it
+Backing up using online storage
+You can back up your data to the internet (also known as ‘the cloud’) if you have reliable internet access. Most providers offer limited free storage, and large amounts of additional storage can be purchased at low cost.
+
+Below we've provided links that give specific instructions about how to back up your data online.
+
+Show All
+
+For iPhone / Apple users
+Show
+
+For Google users
+Show
+
+For Microsoft users
+Show
+Backing up using a storage device
+You should back up your data using an external storage device (such as a USB stick or an external hard drive) if you don’t have a reliable internet connection.
+
+Note that you’ll also have to keep the storage device safe in a secure location. The device should not stay connected to your device when not in use, as some viruses will also affect devices that are connected to an infected computer.
+
+Below we've provided links that give specific instructions about how to back up your data to a storage device.
+
+Google: Transfer files between your Windows/Mac/Chromebook & Android device
+Apple Back up to macOS, Back up your files with Time Machine
+Windows: Back up and restore your PC
+Tip
+To be extra safe, consider using online and a storage device to create two backups, in case one of them is lost or stolen, or if the storage device fails. You should protect your online backups by turning on 2-step verification (2SV).
+
+Restoring backups
+Once you've made your backup, it's important you know how to restore it, and to check that it contains all your important data.
+
+Google: Restore data on your Android device
+Apple: Restore your iPhone, iPad or iPod touch from a backup
+Windows: Back up and restore in Windows
+
+Page 3 of 6
+
+2. Protecting your devices
+Phones, laptops and tablets hold important business information. If a criminal accesses these (or any of your business’s shared devices such as tablets used for bookings or meetings), they could:
+
+view your own (or your customers’) private information
+change your passwords and take over critical accounts
+cause financial or reputational damage to your business
+make purchases using your online accounts
+This is why it’s important to lock down access to all devices, including any personal devices that your staff use for work purposes. Think of it like locking your front door. It won’t stop every threat, but it makes most attacks much harder.
+
+It’s especially important for phones and tablets, as these often leave the office environment and so are more likely to be lost or stolen.
+
+Controlling who can access your devices
+Use a 6-digit PIN or a strong password to prevent unauthorised people accessing your device when you turn it on (or unlock it). Better still, use fingerprint or face recognition, although if you’re sharing devices, you’ll need to set a PIN/password as well (so that other people can unlock the device).
+
+Below we've provided links that give specific instructions about setting PINs, passwords and fingerprint/face recognition. If your device isn’t listed, check the support area on the manufacturer's official website.
+
+Google: Change or set your password, Using face unlock, Using fingerprint
+Apple: Set a passcode on iPhone, Change login password on Mac,
+Windows: Change or reset your password in Windows, Using face or fingerprint recognition (Windows Hello)
+Tips for choosing a good PIN/password:
+Create a different 6-digit PIN/password for each device, don’t use the same one.
+Avoid guessable PINs like 123456 or 000000.
+If your device comes with a default password, make sure you change it.
+Avoid common passwords that criminals will try (like password or abcd1234). If you’re already using one of these passwords, you should change it as soon as possible.
+Don’t base PINs or passwords on personal information (like dates of birth, pets names, members of your family, etc).
+You can write your PIN or password down, provided you keep it safe and out of sight.
+A good way to make your password difficult to crack is by combining three random words to create a password (for example fishapplesing)
+Keeping your devices up to date
+Viruses and other types of malware (such as ransomware) can harm your organisation’s devices, and the data stored on them. The best way to protect your organisation from viruses is to keep all your devices up to date, including the software and apps that they use.
+
+Updating can improve performance, add new features, and most importantly, fixes bugs in software that criminals could use to hack your device. Below we've provided links that give specific instructions about updating your devices. If your device isn’t listed, check the support area on the manufacturer's official website.
+
+Google: Check and update your Android version
+Apple: Update macOS, Update your iPhone or iPad
+Windows: Install Windows Updates
+Updating your devices may take some time and requires a reliable internet connection, so it’s best to do this at a location where you can access wifi and keep your device plugged in.
+
+Note
+If your phone, laptop or computer is no longer supported, you should replace it with a more up-to-date model. You don’t need the latest model, just something that still receives updates. If you do decide to replace your device, please refer to the NCSC’s guidance on buying and selling devices.
+
+Keeping your apps up to date
+Apps that are out of date (ie no longer supported by the manufacturer) could include bugs that a criminal could exploit to hack your device. Fortunately, it’s simple to set your device to update apps automatically, so they are kept up-to-date without you having to check.
+
+Google: Updating apps on Android (Google Play)
+Apple: Updating apps on iPhone, iPad and iMac
+Windows: Updating apps on Windows (Microsoft Store)
+Deleting out-of-date apps
+If there are apps or software on your devices that you no longer use, you should delete them. This will also save storage and can improve how your device performs. If you use apps or software that no longer receive updates, you should find an alternative that is supported, as using an unsupported app leaves you at risk.
+
+Warning
+Only download apps from official stores or websites. Apps from your devices built-in store are vetted before they're released, so they can be checked for security issues.
+
+Below we've provided links that give specific instructions about deleting apps.
+
+Google: Delete apps on your Android device
+Apple: Uninstall an app on Mac, Delete apps from iPad, Delete apps from iPhone
+Windows: Remove apps and programs in Windows
+Keep your web browsers up to date
+As with apps, an out-of-date web browser can include bugs that a criminal could use to hack your device. Most browsers are set to automatically update, but some require you to reopen them before the update is applied.
+
+You can use the NCSC’s Check your web browser tool to check you’re using the most up to date version. It works with all popular browsers including Google Chrome, Microsoft Edge, Safari and Mozilla Firefox. Simply click on the link below using the browser you want to test.
+
+Access the NCSC’s ‘Check your web browser’ tool
+
+Check your antivirus and firewall
+Antivirus software stops computer viruses from harming your devices, whilst a firewall blocks unwanted connections (usually from the internet) from reaching your device. Modern devices have antivirus and firewall software built in (and turned on by default), but you should still check these are both switched on in case a previous user has turned them off.
+
+Apple: Turn on firewall connection
+Windows: Configure Windows firewall, Windows Security App (Virus Protection)
+Note
+Apple devices contain built-in virus protection which is already turned on. Similarly, you don’t need antivirus on your smartphone, provided that you only install ‘official’ apps (from sites like Google Play and Apple’s App Store).
+
+3. Secure your email
+If a criminal hacks into your business email account, they could:
+
+access private information about you (including your banking details)
+post emails and messages pretending to be from you (and use this to trick other people)
+reset all your other account passwords (and get access to all your other online accounts)
+Business emails also qualify as data, so you must protect your account as part of your GDPR obligations.
+
+Use a strong and unique password
+Always use a strong and separate password to access your email account. That is, use a password that you don’t use for any of your other accounts, either at home or at work. If you've used the same password across different accounts, cyber criminals only need one password to access all your accounts. Refer to the section above for tips on creating strong passwords.
+
+If you have re-used your email password across other accounts, change your email password as soon as possible. Below we've provided links that give specific instructions about changing email passwords.
+
+Change your password in Outlook
+Google: Change or reset your password
+Change your Apple Account password
+Reset or change your Yahoo password
+Change or reset your BT Email password
+Use a password manager
+Creating different passwords for all of your important accounts - and remembering them - is difficult. This is why the NCSC recommend you save your passwords to your device/browser, or use a password manager. Password managers can also help you to create new passwords, and to create and store passkeys (a new alternative to passwords).
+
+Saving passwords on your device
+If your team all use the same types of device (for instance, all iPhones, or all Android phones), then using the password managers that are built into your device is a good option. As with all passwords, your ‘master password’ should be unique, strong, and not be based on any personal info.
+
+Apple: Managing passwords across devices
+Manage your saved passwords in Android or Chrome
+Saving passwords in your browser
+If you use a browser to access most of your online work accounts, then browser-based password managers that are built into all popular browsers (such as Chrome, Safari and Edge) are a good option. They remember and ‘auto-fill’ your passwords, meaning you can log in with a single click.
+
+Manage passwords in Chrome
+Fill in personal information in Safari
+Save or forget passwords in Edge
+Using a password manager app
+If you use different browsers to access your work accounts, and perhaps even different types of devices (such as laptops and phones), then using a ‘password manager app’ is a good option. These apps can synchronise your passwords across different devices. Many password manager apps will also provide extra features, such as generating strong passwords for you. You can use trusted sites online to find a password manager that’s right for you. Remember, if you're downloading a password manager app, make sure it's from an official app store.
+
+Turn on 2-step verification for email
+Turning on 2-step verification (or 2SV) is one of the most effective ways to protect your email (and other accounts) from criminals. 2SV, which is also known as two-factor authentication, keeps cyber criminals out of your accounts even if they know your passwords.
+
+When you set up 2SV, you’ll normally be sent a PIN or code, often by SMS or email. You then need to enter this PIN to prove that it's really you (since it’s presumed only you - and not the cyber criminal) can access your phone or email.
+
+Below we've provided links that give specific instructions about turning on 2SV for your email passwords.
+
+Microsoft Outlook
+Google Gmail
+Apple iCloud
+Yahoo
+BT
+Note
+There are different types of 2SV available - including using ‘authenticator apps’ or backup codes - which you should consider (for instance, if you’ve lost your phone). For more details refer to the NCSC’s guidance on setting up 2-step verification.
+
+Use a passkey for your email
+Passkeys provide a simple way of signing into your digital accounts that’s more secure than using passwords or 2SV. If you use passkeys, you don’t need to remember your passwords for all the accounts you regularly access, as your device will remember them for you.
+
+There are a number of good reasons to use passkeys (which are explained in this NCSC blog about passkeys), but the main reasons are:
+
+they are faster and simpler: using a passkey simply involves unlocking your device
+they are more secure: you can’t be tricked into sharing your passkey with a criminal
+they can’t be re-used: your device will create a strong and unique passkey for every account you set up, so criminals can’t guess them, or try the same passkey on different accounts
+For instructions on how to use passkeys for your email accounts, please refer to the following links:
+
+Microsoft Outlook: Signing it with a passkey
+Google Gmail: Sign in with a passkey instead of a password
+Yahoo Mail: Create a passkey
+
+4. Secure your important online accounts
+Once you've secured your email, you should check all the other online accounts your business relies on, especially those that store customer or staff information, or would cause serious disruptions if stolen.
+
+This might include:
+
+banking and finances
+HR and payroll
+social media (Instagram, Facebook, X, LinkedIn)
+online storage (Google Drive, OneDrive, iCloud)
+your company website (and domain hosting if that is a separate account)
+point of sale (POS) software
+Use strong passwords for important accounts
+As with your email account, you should make sure that all your online accounts are protected using a strong password that you don’t use for any of your other accounts. Refer to the previous section for tips on creating strong passwords, and on using a password manager.
+
+If you have re-used any of your passwords across business-critical accounts, you should change them as soon as possible. Below we've provided links that give specific instructions about changing passwords for common accounts.
+
+Update your online storage passwords
+Google Cloud
+Microsoft OneDrive
+Apple iCloud
+Update your social media passwords
+Instagram
+Facebook
+X / Twitter
+LinkedIn
+TikTok
+Turn on 2-step verification for important accounts
+As we explained above, turning on 2-step verification (or 2SV) is one of the most effective ways to protect your online accounts, as it prevents cyber criminals from accessing them even if they know your password. Below we've provided links that give specific instructions about turning on 2SV for common products. You can find instructions for other products on their official support websites.
+
+Turn on 2SV for social media
+Instagram
+Facebook
+X (formerly Twitter)
+LinkedIn
+TikTok
+Turn on 2SV for other accounts
+Microsoft Account
+Google Account
+Amazon Account
+Apple ID
+WhatsApp
+PayPal
+Ring
+Using passkeys for important accounts
+Passkeys are still a relatively new technology, but many popular websites, apps and organisations (such as Ebay, LinkedIn, Amazon, PayPal and WhatsApp) are adding passkey support all the time. You can check which services support passkeys by visiting this WhoSupportsPasskeys website.
+
+Removing unnecessary user accounts
+Over time, your business may have created accounts for staff, suppliers or contractors, across tools like email, cloud storage, social media and finance systems. When people leave or no longer need access, those accounts often stay active without anyone noticing, so are more likely to have outdated passwords and security settings. For this reason, you should remove or disable the accounts you no longer use.
+
+Below we've provided links that give specific instructions about removing common accounts. For services related to your business's website, banking and finance, HR and payroll, point of sale, and payment, visit their official website for guidance on removing or disabling users.
+
+Remove online storage accounts
+Google Cloud
+Microsoft OneDrive
+Apple iCloud
+Remove social media accounts
+Facebook
+X / Twitter
+LinkedIn
+Tip
+Staff come and go, and people’s roles change. Make it a habit to review who has access to important accounts every few months, and remove anyone who no longer needs it.
+
+Create separate user and administrator accounts for laptops/desktops
+Most laptops, PCs and Macs come with one main account, usually an administrator, that you use when logging in. That account can install apps, change settings and control the whole device.
+
+If you're using this administrator account when you suffer a cyber attack, a criminal could take full control of your device and accounts, and even lock you out. For this reason, you should create an additional standard user account, and use this for all your day-to-day work.
+
+By using a standard user account for everyday tasks (and reserving administrator access only when needed) you reduce the risk of serious harm. We’ve included links below that explain how to create additional user accounts for Windows and Mac devices. Note that you must be logged in as administrator to add standard accounts.
+
+Microsoft: Manage user accounts in Windows
+Apple: Add a user on MAC
+
+5. Spotting cyber attacks
+Cyber attacks often start quietly, and might include:
+
+unusual emails in your inbox
+customers receiving emails from you that you’ve not sent
+a login alert you don’t recognise
+a device behaving slowly or unexpectedly
+unauthorised payments leaving your account
+Spotting phishing scams
+85%
+of cyber attacks against businesses start with a scam email
+
+Phishing is when scammers use fake emails, texts or calls to trick people into handing over sensitive information or transferring money. Phishing is often the means by which cyber criminals access your accounts or devices, and they might try to get:
+
+login or bank details
+access to sensitive business details, or your customers' details
+access to your email (from which they can gain control of all your other accounts)
+Many phishing messages look convincing. They might pretend to be from someone you know or trust (like a bank, or a part of government), and pressure you into acting fast. They will often contain links to websites controlled by criminals, which may download a virus onto your computer, or steal your login/bank details.
+
+The following example of a phishing email includes a number of tell-tale signs that suggests the email might be suspicious.
+
+a screenshot of a new tax calculation letter
+Misspelled email addresses
+Unexpected attachments
+Generic greetings like ‘Dear valued customer’
+Links that direct you to unknown sites
+Spelling and grammar mistakes
+Poor quality or strange-looking logos
+If you have any doubts about a message, contact the organisation directly. Don’t use the numbers or links in the message – use the details from their official website. If you think you’ve clicked on a suspicious message, or you’ve been tricked into sharing your password (or other personal information), don’t panic. Read the NCSC’s phishing advice on steps to take to protect yourself, and follow the appropriate steps. You can also report suspicious messages to the NCSC.
+
+Think about what you share online
+Consider what information is on your organisation's website and social media pages. What do your website visitors need to know, and what detail is unnecessary (but could be useful for criminals). You can reduce the likelihood of receiving scam messages by removing any content that’s not essential to your business. This could include:
+
+staff profiles or biographies
+blogs that reveal personal information
+finance contents or details about any third party you use
+social media posts or links to outdated connections on platforms such as LinkedIn
+You and your staff should understand how sharing personal information can affect your organisation, and where necessary you should review your privacy settings within your social media accounts. Where possible, use separate business and personal accounts for social media. If you use personal social media for business, treat it like a business account, which means:
+
+review what it reveals publicly
+apply the same caution you would for business channels
+control who is allowed to post on your behalf
+ensure that staff who leave (or change roles) no longer have access
+
+Plan for cyber attacks
+Learning to recognise the signs of an attack early - and knowing how to respond - can stop a small issue becoming a major one. If the worse happens and a cyber attack gets through, having a plan means you can act fast, stay in control, and recover quicker. Just like you know what to do if there’s a fire, your business should have a cyber attack plan in place that will define who does what (and when) if something goes wrong.",22655,3715
+src005,Plan: Your cyber incident response processes,National Cyber Security Centre (NCSC),https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes,Government Cybersecurity Guidance,2019,src005_ncsc_incident_response_processes.txt,"incident management, incident response processes, incident triage, incident categorisation, severity matrix, post incident review, playbooks, regulatory requirements","Incident management
+How to effectively detect, respond to and resolve cyber incidents.
+
+Plan: Your cyber incident response processes
+iStock.com/VectorMine
+This section outlines the ingredients of a basic response plan, breaking down how an incident should be managed in practice. This will enable you to develop your own tailor-made plan.
+
+Whether your organisation is 10 people or 10,000, putting guidance in place on how to handle incidents will help you make good decisions under the pressure of a real incident.
+
+Taking the time to create a plan will help you identify gaps in your incident handling capabilities.
+
+Developing an incident response plan is a critical step towards a robust and effective incident management and technical response capability.
+
+Contents
+Developing an Incident Response (IR) plan
+Incident Management (IM)
+Incident Triage
+Incident Categorisation
+Escalation and decision making
+Core technical response
+Post incident review
+Playbooks and regulatory issues
+Incident Response (IR) - developing your plan
+Your cyber security incident response plan should be the starting point for your incident handling process.
+
+A basic incident response plan should include:
+Key contacts
+IR team/provider, IT, Senior Management, Legal, PR, HR, Insurance. Always consider the risk of people being unavailable - ideally include at least 2 contact methods and 2 or more people (or group) details.
+
+Escalation criteria
+Along with a process for critical decisions
+
+
+Basic flowchart or process
+This should cover the full incident life-cycle
+
+
+At least one conference number
+This should be always available for urgent incident calls
+
+Basic guidance on legal or regulatory requirements
+When to engage legal support, HR, or follow careful evidence capture guidelines
+
+This is a basic plan. Most of the topics and information discussed in this guidance should be documented in (or alongside) your IR plan.
+
+To enhance your IR plan, look to include:
+Simple checklists which can be used easily during an emergency
+Forms for documenting and tracking the incident and for post-incident review, to ensure all key elements are captured
+Include additional detail on the IR stages and more technical guidance on containing, analysing, remediating and recovering from the incident
+Playbooks / guidance on specific types of incidents
+In addition to an IR plan, you should also have inter-linked business continuity, disaster recovery and communications plans (covering internal and external communications).
+
+Incident response - high level process
+The diagram below provides an example of a high level incident response process, with guidance notes in red.
+
+Incident management - Comms, overseeing, tracking and documenting
+Incident management collects together the co-ordinating functions which guide, inform and support the wholeresponse process. It encompasses a number of aspects, including:
+
+Tracking, documenting, assigning and correlating all findings, tasks and communications. Note that keeping careful track of the whole response is very important in cases which may later be reviewed by regulators or courts. This includes real or potential data breaches and criminal activity.
+Arranging of regular update meetings or calls, and involvement of relevant teams
+Escalating serious incidents to senior management
+Ensuring the incident is communicated appropriately (to team, wider business, other stakeholders)
+Ensuring that the full incident lifecycle is covered from initial discovery through to close down.
+*Consider options for secure or alternative communications in event of a sensitive incident, or where normal channels are unavailable due to network/email/phone system outage.
+
+Clarity is critical
+Understanding everyone's roles and responsibilities is central to ensuring an incident is managed, and therefore handled, successfully.
+
+There must be a central point of co-ordination, no matter who is involved, to ensure all findings are correlated and actions are planned.
+
+An example set of incident response team roles is shown in ""Creating your Cyber Security Incident Response Team"".
+
+Keeping a careful record of the incident response, decisions made, actions taken, data captured (or missing) is incredibly useful for post-incident reviews. This is especially true if you will need to present evidence of your response to a regulatory body.
+
+Triage - Understanding the type and severity of an incident
+Understanding the type and severity of an incident allows you to determine how urgent your response is. It also enables you ensure that the correct people are involved from the outset.
+
+There are two aspects to look at when assessing an incident: Severity and category, or type.
+
+Severity is typically considered against the following:
+
+1
+Availability
+Is the availability of data or systems impacted? (i.e. what is the impact on business output?)
+
+2
+Confidentiality
+Has sensitive data been accessed, leaked or stolen?
+
+3
+Integrity
+Could data or systems have been altered such that they cannot be trusted?
+
+With all of the above, consideration should be given to the scale of the problem, to what type of system or data is involved, and the practical consequences of the incident.
+
+When quantifying impact, it can help to have full documentation detailing all critical assets and data.
+
+Severity matrix
+To aid your evaluation of incident severity, create a matrix of example outcomes, rated for severity. These will help inform how serious the response to the incident should be, who needs to be involved and whether the response needs to take priority over other activities.
+
+Below is an example severity matrix. You should think carefully about what matters most to your business and tailor the Examples column to fit your organisation:
+
+Severity Examples
+Critical
+Over 80% of staff (or several critical staff/teams) unable to work
+Critical systems offline with no known resolution
+High risk to / definite breach of sensitive client or personal data
+Financial impact of £[TBC]
+Severe reputational damage - likely to impact business long term
+High
+50% of staff unable to work
+Risk of breach of personal or sensitive data
+Non critical systems affected, or critical systems affected with known (quick) resolution
+Financial impact of £[TBC]
+Potential serious reputational damage
+Medium
+20% of staff unable to work
+Possible breach of small amounts of non-sensitive data
+Low risk to reputation
+Small number of non-critical systems affected with known resolutions
+Low
+Minimal, if any, impact
+One or two non-sensitive / non-critical machines affected
+<10% of non critical staff affected temporarily (short term)
+Categorisation of an incident
+You should also determine what type of incident you are facing. Some examples include:
+
+Malicious code: Malware infection on the network, including ransomware
+Denial of Service: Typically a flood of traffic taking down a website, can apply to phone lines, other web facing systems, and in some cases internal systems.
+Phishing: Emails attempting to convince someone to trust a link/attachment.
+Unauthorised Access: Access to systems, accounts, data by an unauthorised person (internal or external) – for example access to someone's emails or account.
+Insider: Malicious or accidental action by an employee causing a security incident.
+Data breach: Lost/stolen devices or hard copy documents, unauthorised access or extraction of data from the network (usually linked with some of the above).
+Targeted attack: An attack specifically targeted at the business - usually by a sophisticated attacker (often encompassing several of the above categories).
+Category matrix
+As with severity, it is very useful to create a matrix of the different categories.
+
+You can enhance this by adding examples of different severity incidents alongside each category. This will help guide and inform your response.
+
+Escalation - decision making and authorities
+Escalation
+Typically, matrices are used to determine the severity or priority of an incident. The severity level will inform how quickly the incident needs to be handled and who it might need to be escalated to.
+
+For example, a high or critical severity incident is likely to always need to go up to CIO or board level. A low priority incident could most likely be handled by the IT security team alone. You should document who the escalation points of contact are, along with their contact details (including out of hours) and how quickly the escalation needs to occur.
+
+Authorities
+The people escalated to must have the authority to make critical decisions. For example, when a decision may result in major business impact, such as taking a critical service or system offline.
+
+Identify the people who are empowered (or who hold delegated authority) to make such decisions and ensure the escalation process includes these key personnel, as appropriate. It is also important to consider deputies and a process to enable others to make decisions, should the primary contact not be available.
+
+In addition to generic guidance, it may be useful to identify specific situations where the technical team should act autonomously, based on the highest business risks and where taking early containment action is likely to reduce the impact of particular incidents.
+
+Core response - The incident response cycle
+The four core response stages of analyse, contain, remediate and recover are considered in detail in Technical response capabilities.
+
+But a brief description of each stage is provided here.
+
+Show All
+
+Analyse
+Show
+
+Contain / Mitigate
+Show
+
+Remediate / Eradicate
+Show
+
+Recover
+Show
+Throughout the response, all tasks and findings should be tracked. Findings and analyses should be correlated, response actions re-prioritised.
+
+In some cases, the response will need to be escalated or de-escalated.
+
+Post incident review and close down - Learning from the incident
+A post incident review should cover:
+
+Lessons from the incident itself
+
+Are there security improvements which could have prevented the incident, or enabled earlier detection?
+Consider both the tactical fixes that would have prevented or detected this incident as well as strategic solutions that may only be identifiable across multiple incidents. For example, ineffective governance processes leading to multiple intrusions through previously un-recorded, internet-facing, assets.
+In particular, was there any information which would have significantly helped your response but which was difficult or impossible to obtain? Make a plan to gather this data ahead of any future attacks.
+Lessons from the response
+
+Was the response successful and effective?
+Were there elements which could have been handled better?
+Was there data which could have been useful but wasn't available (For example, the right logs, or something that was overwritten early in the response?). Keeping a record of activities during the response will assist with this review.
+Asking questions
+You should consider these issues across people, process and technical capabilities.
+
+For example:
+
+Were the relevant data and tools available to enable the analysis?
+Did the processes and communications work well?
+Were the right people involved and empowered to make the necessary decisions?
+Playbooks
+A playbook (or runbook) is a detailed response plan, usually focused on a specific incident type.
+
+Typical playbook examples include 'malware infection', 'phishing emails', 'data breach' and so on.
+
+We recommend you start with the top 3-5 most likely and high risk incident types for your business. To determine what these are, review previous incidents affecting your organisation as well as drawing on threat intelligence and general cyber security news, relevant to your sector and the countries in which you operate.
+
+You should also consider those threats which apply globally, such as major ransomware attacks.
+
+As a minimum, you should document a set of simple instructions which will cover at least the first few hours of each incident, as these can be the most critical and time pressured.
+
+Playbook instructions should include:
+
+Who to contact - technical teams, suppliers, senior management, and when to engage Legal, HR, PR if required
+How to understand / triage the incident (specifics relating to this type of incident)
+Guidance on reducing the impact / preventing further impact - specific types of containment or mitigation actions
+Steps on retaining evidence or data if required
+Enhanced playbooks
+Further incident types and additional stages of guidance can also be included. For example, guidance on analysis, how to fully remediate and recover from the incident, how and when to close down, and how to perform a post incident review.
+
+
+You should consider legal, media and regulatory aspects. Alternatively, the IR team's playbooks could just include guidance on when to engage these teams, who may have their own detailed guidance in this area.
+
+Playbooks can also be implemented and embedded within incident management and orchestration systems, if appropriate.
+
+Legal and Regulatory Requirements
+No matter the type of business, assuming the organisation is based in, or does business within the UK or EU, GDPR and DPA regulations will need to be adhered to.
+
+Nearly all organisations will hold personal data for employees and for their customers. There may also be specific regulatory requirements for the sector, and potentially, specific customer reporting requirements based on any contractual agreements.
+
+Minimum preparations in this area should include engaging legal advice and documenting:
+
+What constitutes a reportable incident, based on the types and volumes of data your business holds (including any data held by suppliers)
+When and how to engage legal support
+Extra steps required. For example, preservation of evidence or recording of actions taken
+To further improve this, the following should also be considered:
+
+Create forms ready for any regulatory reporting
+Run workshops focused on scenarios which invoke legal / regulatory requirements and rehearse the appropriate steps
+Law enforcement and evidential handling
+
+If the decision is made to undertake any legal proceedings (e.g. prosecute a criminal) then there will also be a requirement to engage relevant law enforcement agencies. This (along with any civil cases) may require careful handling of evidence. ACPO has advice on this process.",14362,2188
+src006,Respond to a compromised cloud email account,Microsoft,https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account,Vendor Documentation,2025,src006_microsoft_compromised_email_account.txt,"compromised account, mailbox security, business email compromise, Microsoft Defender, account remediation, incident response","User credentials control access to Microsoft Entra ID accounts, which are central to compromise investigations. Once an attacker gains access to the account, they can access the associated Microsoft 365 mailbox, SharePoint folders, or files in the user's OneDrive. Remediation and investigation of a compromised user focuses on the affected account and the services associated with the account.
+
+Attackers often use a compromised user's mailbox to send to recipients inside and outside of the organization. Business Email Compromise (BEC) is a prolific type of attack and is addressed in this article.
+
+This article addresses the symptoms of account compromise (specifically, the mailbox) and how to regain control of the compromised account.
+
+Common symptoms of a compromised Microsoft 365 email account
+One or more of the following activities might indicate an account associated with a Microsoft 365 mailbox is compromised:
+
+The mailbox is blocked from sending email.
+Suspicious activity. For example, missing or deleted email.
+Suspicious Inbox rules. For example:
+Rules that automatically forward email to unknown addresses.
+Rules that move messages to the Notes, Junk Email, or RSS Subscriptions folders.
+The Sent Items or Deleted Items folders contain suspicious messages. For example, ""I'm stuck in London, send money.""
+Changes to the user's contact in the Global Address List (GAL). For example, name, telephone number, or postal code.
+Frequent password changes or unexplained account lockouts.
+Recently added external email forwarding.
+Suspicious email message signatures. For example, a fake banking signature or a prescription drug signature.
+
+Secure and Restore Email Function to a Compromised Microsoft 365 Mail Enabled Account
+After the attacker gains access to an account, you need to block access to the account as soon as possible.
+
+The following steps address known methods that might allow the attacker to maintain persistence and regain control of the account later. Be sure to address each step.
+
+Step 1: Disable the affected user account
+Disabling the compromised account is preferred and highly recommended until you complete the investigation.
+
+If necessary, install the Microsoft Graph PowerShell module in PowerShell by running the following command:
+
+PowerShell
+Install-Module -Name Microsoft.Graph -Scope CurrentUser
+
+Connect to Microsoft Graph by running the following command:
+
+PowerShell
+Connect-MgGraph -Scopes ""User.ReadWrite.All""
+
+To store the details of the user account in the variable named $user, replace <UPN> with the user's account name (user principal name or UPN), and then run the following command:
+
+PowerShell
+$user = Get-MgUser -Search UserPrincipalName:'<UPN>' -ConsistencyLevel Eventual
+
+For example:
+
+PowerShell
+$user = Get-MgUser -Search UserPrincipalName:'jason@contoso.onmicrosoft.com' -ConsistencyLevel Eventual
+
+Run the following command to disable the user account:
+
+PowerShell
+Update-MgUser -UserId $user.Id -AccountEnabled $false
+
+If you can't disable the account, the next best step is to reset the password. For instructions, see Reset passwords in Microsoft 365 for business.
+
+Be sure to use a strong password: upper and lowercase letters, at least one number, and at least one special character.
+Don't send the new password to the user through email, because the attacker could have access to the mailbox at this point.
+Use a unique password the attacker can't guess. Even if the password history requirement allows it, don't reuse any of the last five passwords.
+If the account is synced from Active Directory, reset the password in Active Directory and reset it twice to mitigate the risk of pass-the-hash attacks. For instructions, see Set-ADAccountPassword.
+If the user's identity is federated with Microsoft 365, you must change the account password in the on-premises environment and then notify the administrator of the compromise.
+Be sure to update app passwords. App passwords aren't automatically revoked when you reset the password. The user should delete existing app passwords and create new ones. For more information, see Manage app passwords for two-step verification.
+We highly recommend enabling and enforcing multifactor authentication (MFA) for the account. MFA effectively safeguards against account compromise and is essential for accounts with admin privileges.
+
+Step 2: Revoke User Access
+This step immediately invalidates any active access using the stolen credentials, and prevents the attacker from accessing more sensitive data or doing unauthorized actions on the compromised account.
+
+Run the following command in an elevated PowerShell window (a PowerShell window you open by selecting Run as administrator):
+
+PowerShell
+Set-ExecutionPolicy RemoteSigned
+
+If necessary, run the following commands to install the required modules for Microsoft Graph PowerShell:
+
+PowerShell
+Install-Module Microsoft.Graph.Authentication
+
+Install-Module Microsoft.Graph.Users.Actions
+
+Connect to Microsoft Graph by running the following command:
+
+PowerShell
+Connect-MgGraph -Scopes User.RevokeSessions.All
+
+Replace <UPN> with the user's account (user principal name or UPN), and then run the following command:
+
+PowerShell
+Revoke-MgUserSignInSession -UserId <UPN>
+
+For example:
+
+PowerShell
+Revoke-MgUserSignInSession -UserId jason@contoso.onmicrosoft.com
+
+Step 3: Review the MFA registered devices for the affected user
+Identify and remove any suspicious devices added by an attacker. Also, ensure any unrecognized MFA methods are removed to secure the user's account.
+
+Step 4: Review the list of applications with user consent
+Remove and revoke any applications that shouldn't be allowed.
+
+Step 5: Review the administrative roles assigned to the user
+Remove any roles that shouldn't be allowed.
+
+Step 6: Review mail forwarders
+Remove any suspicious mailbox forwarding that the attacker added.
+
+Connect to Exchange Online PowerShell.
+
+To see if mailbox forwarding (also known as SMTP forwarding) is configured on the mailbox, replace <Identity> with the name, email address, or account name of the mailbox, and then run the following command:
+
+PowerShell
+Get-Mailbox -Identity \<Identity\> | Format-List Forwarding*Address,DeliverTo*
+
+For example:
+
+PowerShell
+Get-Mailbox -Identity jason@contoso.com | Format-List Forwarding*Address,DeliverTo*
+
+Observe the values of the following properties:
+ForwardingAddress: A nonblank value means email is being forwarded to the specified internal recipient.
+ForwardingSmtpAddress: A nonblank value means email is being forwarded to the specified external recipient. If both ForwardingAddress and ForwardingSmtpAddress are configured, email is forwarded only to the ForwardingAddress internal recipient.
+DeliverToMailboxAndForward: Controls how messages are delivered and forwarded to recipients specified by ForwardingAddress or ForwardingSmtpAddress:
+True: Messages are delivered to this mailbox and forwarded to the specified recipient.
+False: Messages are forwarded to the specified recipient. Messages aren't delivered to this mailbox.
+
+To see if any Inbox rules are forwarding email from the mailbox, replace <Identity> with the name, email address, or account name of the mailbox, and then run the following command:
+
+PowerShell
+Get-InboxRule -Mailbox <Identity> -IncludeHidden | Format-List Name,Enabled,RedirectTo,Forward*,Identity
+
+For example:
+
+PowerShell
+Get-InboxRule -Mailbox jason@contoso.com -IncludeHidden | Format-List Name,Enabled,RedirectTo,Forward*,Identity
+
+Observe the values of the following properties:
+Enabled: Whether the rule is enabled (True) or disabled (False).
+RedirectTo: A nonblank value means email is being redirected to the specified recipients. Messages aren't delivered to this mailbox.
+ForwardTo: A nonblank value means email is being forwarded to the specified recipients.
+ForwardAsAttachmentTo: A nonblank value means email is being forwarded to the specified recipients as an email attachment.
+Identity: The globally unique value of the rule. To see complete details of the rule, replace <Identity> with the Identity value, and then run the following command:
+
+PowerShell
+Get-InboxRule -Identity ""<Identity>"" -IncludeHidden | Format-List
+
+For example:
+
+PowerShell
+Get-InboxRule -Identity ""jason\10210541742734704641"" -IncludeHidden | Format-List
+
+Perform an Investigation
+When a user reports unusual symptoms, it's crucial to conduct a thorough investigation. The Microsoft Entra admin center and the Microsoft Defender portal provide several tools to help examining suspicious activity on user accounts. Be sure to review the audit logs from the onset of the suspicious activity until you complete the remediation steps.
+
+Microsoft Entra sign-in logs and other risk reports in the Microsoft Entra admin center: Examine the values in these columns:
+IP address
+Sign-in locations
+Sign-in times
+Sign-in success or failure
+
+Audit logs in the Defender portal: Filter the logs for activity using a date range that starts immediately before the suspicious activity occurred. Don't filter specific activities during the initial search.
+
+By analyzing the provided logs, you can pinpoint the specific time frame that requires further attention. Once identified, review the messages sent by the user during this period for more insight.
+
+Message Trace in the Defender portal: Verify the contents of the Sent items folder of the account in Outlook or Outlook on the web.
+
+After the investigation is complete
+If you disabled the account during the investigation, reset the password and then enable the account as described earlier in this article
+
+If the account was used to send spam or a high volume of email, it's likely that the mailbox is blocked from sending mail. Remove the user from the Restricted entities page.",9762,1371
+src007,Incident response overview,Microsoft,https://learn.microsoft.com/en-us/security/operations/incident-response-overview,Vendor Documentation,2025,src007_microsoft_incident_response_overview.txt,"incident response, security operations, SecOps, technical response best practices, threat remediation, post-incident cleanup","Incident response is the practice of investigating and remediating active attack campaigns on your organization. Incident response is part of the security operations (SecOps) discipline and is primarily reactive in nature.
+
+Incident response has the largest direct influence on the overall mean time to acknowledge (MTTA) and mean time to remediate (MTTR) that measure how well security operations are able to reduce organizational risk. Incident response teams heavily rely on good working relationships between threat hunting, intelligence, and incident management teams (if present) to actually reduce risk.
+
+Incident response process
+The first step is to have an incident response plan in place that encompasses both internal and external processes for responding to cybersecurity incidents. The plan should detail how your organization should:
+
+Address attacks that vary with the business risk and impact of the incident, which can vary from an isolated web site that is no longer available to the compromise of administrator-level credentials.
+Define the purpose of the response, such as a return to service or to handle legal or public relations aspects of the attack.
+Prioritize the work that needs to get done in terms of how many people should be working on the incident and their tasks.
+
+During an incident, it's critical to:
+
+Keep calm
+Incidents are extremely disruptive and can become emotionally charged. Stay calm and focus on prioritizing your efforts on the most impactful actions first.
+
+Do no harm
+Confirm that your response is designed and executed in a way that avoids loss of data, loss of business-critical functionality, and loss of evidence. Avoid decisions that can damage your ability to create forensic timelines, identify root cause, and learn critical lessons.
+
+Involve your legal department
+Determine whether they plan to involve law enforcement so you can plan your investigation and recovery procedures appropriately.
+
+Be careful when sharing information about the incident publicly
+Confirm that anything you share with your customers and the public is based on the advice of your legal department.
+
+Get help when needed
+Tap into deep expertise and experience when investigating and responding to attacks from sophisticated attackers.
+
+Like diagnosing and treating a medical disease, cybersecurity investigation and response for a major incident requires defending a system that is both:
+Critically important (can't be shut down to work on it).
+Complex (typically beyond the comprehension of any one person).
+
+During an incident, you must strike these critical balances:
+
+Speed
+Balance the need to act quickly to satisfy stakeholders with the risk of rushed decisions.
+
+Sharing information
+Inform investigators, stakeholders, and customers based on the advice of your legal department to limit liability and avoid setting unrealistic expectations.
+
+Technical response best practices
+For the technical aspects of incident response, here are some goals to consider:
+Try to identify the scope of the attack operation. Most adversaries use multiple persistence mechanisms.
+Identify the objective of the attack, if possible. Persistent attackers will frequently return for their objective (data/systems) in a future attack.
+
+Here are some useful tips:
+
+Don't upload files to online scanners
+Many adversaries monitor instance count on services like VirusTotal for discovery of targeted malware.
+
+Carefully consider modifications
+Unless you face an imminent threat of losing business-critical data—such as deletion, encryption, and exfiltration—balance the risk of not making the modification with the projected business impact. For example, temporarily shutting down your organization's internet access may be necessary to protect business-critical assets during an active attack.
+
+If changes are necessary where the risk of not doing an action is higher than the risk of doing it, document the action in a change log. Changes made during incident response are focused on disrupting the attacker and may impact the business adversely. You'll need to roll back these changes after the recovery process.
+
+Don't investigate forever
+You must ruthlessly prioritize your investigation efforts. For example, only perform forensic analysis on endpoints that attackers have used or modified. For example, in a major incident where an attacker has administrative privileges, it's practically impossible to investigate all potentially compromised resources (which may include all organization resources).
+
+Share information
+Confirm that all investigation teams, including all internal teams and external investigators or insurance providers, are sharing their data with each other, based on the advice of your legal department.
+
+Access the right expertise
+Confirm that you integrate people with deep knowledge of the systems into the investigation—such as internal staff or external entities like vendors—not just security generalists.
+
+Anticipate reduced response capability
+Plan for 50% of your staff operating at 50% of normal capacity due to situational stress.
+
+Operations response best practices
+For security operations (SecOps) aspects of incident response, here are some goals to consider:
+
+Staying focused
+Confirm you keep the focus on business-critical data, customer impact, and getting ready for remediation.
+
+Providing coordination and role clarity
+Establish distinct roles for operations in support of the crisis team and confirm that technical, legal, and communications teams are keeping each other informed.
+
+Keeping your business perspective
+You should always consider the impact on business operations by both adversary actions and your own response actions.
+
+Here are some useful tips:
+Avoid wasteful spending: Many major incidents result in the purchase of expensive security tools under pressure that are never deployed or used. If you can't deploy and use a tool during the investigation, which can include hiring and training for more staff with the skill sets needed to operate the tool, defer acquisition until after you finish the investigation.
+Access deep expertise: Confirm you have the ability to escalate questions and issues to deep experts on critical platforms. This ability might require access to the operating system and application vendor for business-critical systems and enterprise-wide components such as desktops and servers.
+
+Technical recovery best practices
+For the technical aspects of recovering from an incident, here are some goals to consider:
+
+Don't boil the ocean
+Limit your response scope so that recovery operation can be executed within 24 hours or less. Plan a weekend to account for contingencies and corrective actions.
+
+Avoid distractions
+Defer long-term security investments like implementing large and complex new security systems or replacing anti-malware solutions until after the recovery operation. Anything that doesn't have direct and immediate impact on the current recovery operation is a distraction.
+
+Here are some helpful tips:
+
+Never reset all passwords at once
+Password resets should focus first on known compromised accounts based on your investigation and are potentially administrator or service accounts. If warranted, user passwords should be reset only in a staged and controlled manner.
+
+Consolidate execution of recovery tasks
+Unless you face an imminent threat of losing business-critical data, you should plan a consolidated operation to rapidly remediate all compromised resources (such as hosts and accounts) versus remediating compromised resources as you find them. Compressing this time window makes it difficult for attack operators to adapt and maintain persistence.
+
+Use existing tools
+Research and use the capabilities of tools you deployed before trying to deploy and learn a new tool during a recovery.
+
+Avoid tipping off your adversary
+As practical, you should take steps to limit the information available to adversaries about the recovery operation. Adversaries typically have access to all production data and email in a major cybersecurity incident. But in reality, most attackers don't have time to monitor all your communications.
+
+Incident response process for SecOps
+
+1. Decide and act
+After a threat detection tool such as Microsoft Sentinel or Microsoft Defender XDR detects a likely attack, it creates an incident. The Mean Time to Acknowledge (MTTA) measurement of SOC responsiveness begins with the time your security staff notices the attack.
+
+An analyst on shift is either delegated or takes ownership of the incident and performs an initial analysis. The timestamp for this is the end of the MTTA responsiveness measurement and begins the Mean Time to Remediate (MTTR) measurement.
+
+As the analyst that owns the incident develops a high enough level of confidence that they understand the story and scope of the attack, they can quickly shift to planning and executing cleanup actions.
+
+Depending on the nature and scope of the attack, your analysts can clean up attack artifacts as they go (such as emails, endpoints, and identities) or they may build a list of compromised resources to clean up all at once.
+
+Clean as you go
+For most typical incidents that are detected early in the attack operation, analysts can quickly clean up the artifacts as they find them. This practice puts the adversary at a disadvantage and prevents them from moving forward with the next stage of their attack.
+
+Prepare for a Big Bang
+This approach is appropriate for a scenario where an adversary has already settled in and established redundant access mechanisms to your environment. In this approach, analysts should avoid tipping off the adversary until full discovery of the attacker's presence, because surprise can help with fully disrupting their operation.
+
+Microsoft learned that partial remediation often tips off an adversary, which gives them a chance to react and rapidly make the incident worse. For example, the attacker can spread the attack further, change their access methods to evade detection, cover their tracks, and inflict data and system damage and destruction for revenge.
+
+Cleaning up phishing and malicious emails can often be done without tipping off the attacker but cleaning up host malware and reclaiming control of accounts has a high chance of discovery.
+
+The specific response steps are dependent on the nature of the attack, but the most common procedures used by analysts can include:
+Client endpoints (devices): Isolate the endpoint and contact the user or IT operations/helpdesk to initiate a reinstallation procedure.
+Server or applications: Work with IT operations and application owners to arrange rapid remediation of these resources.
+User accounts: Reclaim control by disabling the account and resetting password for compromised accounts.
+Service Accounts: Because of the high risk of service or business impact, your analysts should work with the service account owner of record, falling back on IT operations as needed, to arrange rapid remediation of these resources.
+Emails: Delete the attack or phishing email and sometimes clear them to prevent users from recovering deleted emails. Always save a copy of original email for later search for post-attack analysis.
+
+2. Post-incident cleanup
+Because you don't benefit from learned lessons until you change future actions, always integrate any useful information learned from the investigation back into your SecOps center.
+
+These learnings can take many forms, but common practices include analysis of:
+Indicators of Compromise (IoCs): Record any applicable IoCs such as file hashes, malicious IP addresses, and email attributes into your SOC threat intelligence systems.
+Unknown or unpatched vulnerabilities: Your analysts can initiate processes to ensure that missing security patches get applied, misconfigurations are corrected, and vendors are informed of ""zero day"" vulnerabilities so that they can create and distribute security patches.
+Internal actions such as enabling logging on assets covering your cloud-based and on-premises resources.
+Review your existing security baselines and consider adding or changing security controls.
+Review your response processes to identify and resolve any gaps found during the incident.",12239,1832
+src008,Identify and secure compromised accounts,Google,https://knowledge.workspace.google.com/admin/support/troubleshooting/identify-and-secure-compromised-accounts,Vendor Documentation,2026,src008_google_workspace_compromised_accounts.txt,"compromised account, security audit, user security checklist, Google Workspace admin, account suspension, multi-factor authentication","Identify and secure compromised accounts
+As an administrator, if you suspect an account may be compromised, you can use this checklist to ensure that your users' accounts are secure (for example, compromised or hijacked accounts). Work with affected users to complete the end-user Gmail security checklist.
+
+Follow these security steps
+
+Step 1. Temporarily suspend the suspected compromised user account
+Suspend a user to prevent unauthorized access.
+Note: Suspending a user resets the user's sign-in cookies and OAuth tokens.
+
+Investigate the potentially unauthorized activity and restore the account. You might also consider enrolling the domain in 2-step verification (2SV).
+Ask the affected user to review their recovery address and complete the Gmail security checklist.
+
+Step 2. Investigate the account for unauthorized activity
+If the compromised user is an administrator, review the Admin audit logs for any configuration changes the user has recently made. Skip this step if it doesn't apply.
+Review mobile devices associated with the affected account and wipe any suspicious devices.
+Investigate the potentially unauthorized activity:
+Use the User log events in the Admin console to view a complete list of successful and unsuccessful web-based sign-ins in your domain for up to 6 months. Suspicious sign-ins are flagged with a warning icon. You can also retrieve the sign-ins for domain accounts via the Reports API.
+Use the Email log search to review delivery logs for your domains and evaluate message transit to and from the possibly compromised accounts. If the account is managed by Vault, you can use the Email log search to review email activity.
+Note: If your users upgrade to an edition that includes Vault, they can recover permanently deleted emails or docs.
+Use the Security report to evaluate the exposure of the domain to data security risks. You should review these reports:
+Oauth log events
+Groups log events
+Drive log events
+Calendar log events
+Verify if any malicious settings were created. You can retrieve user account settings (such as forwarding settings) through the Gmail API. If you suspect a consumer@gmail.com account was used as part of this compromise, please report it.
+
+Step 3. Revoke access to the affected account
+Follow the steps in Reset a user's password.
+Revoke OAuth 2.0 tokens for the user.
+Some applications that use the OAuth 2.0 authentication method will stop accessing data after you reset a user's password. The user must sign in with their account name and new password to receive a new OAuth 2.0 token.
+Remove App passwords that the user created.
+
+Step 4. Return access to the user again
+Unsuspend the account.
+Let users know their new temporary passwords and ask them to set new, unique passwords (no passwords used with any other websites or applications).
+Enable 2-step verification for the domain, and enroll users with security keys (recommended over 2SV codes).
+Work with users to complete the end-user Gmail security checklist. For example, ensure that all your end-user filters and forwarding options are configured appropriately.
+Update your account recovery options.
+Check your account for unusual activity.
+Check for missing or suspicious messages.
+Check your contacts for errors.
+Check your Gmail settings.
+
+Take additional security steps
+We recommend that you take these additional steps to ensure the security of your users' accounts.
+
+Step 1. Enroll in 2-step verification with security keys
+Enrolling in 2-step verification adds an extra layer of security to your users' accounts. It requires users to enter a verification code in addition to their username and password when signing in to their accounts. We recommend using security keys over 2SV security codes for better protection against phishing.
+
+Step 2. Add, secure, or update recovery options
+See Add recovery options to your administrator account for instructions on adding secondary email addresses and phone numbers. We recommend to secure secondary email addresses by changing the passwords or update the secondary email to a new address.
+
+Step 3. Enable account activity alerts
+As an administrator, you can choose to receive account activity alerts when important events occur, such as potentially suspicious sign-ins or service setting changes by other administrators.",4307,671
+src009,Protect your Google Cloud resources from compromised credentials,Google,https://docs.cloud.google.com/docs/security/compromised-credentials,Vendor Documentation,2025,src009_google_cloud_compromised_credentials.txt,"Google Cloud security, compromised credentials, service account key rotation, API key regeneration, OAuth2 client secrets, gcloud CLI revocation, Application Default Credentials (ADC)","Google Cloud credentials control access to your resources hosted on Google Cloud. To help keep your data secure and protected from attackers, you must handle your credentials with utmost care.
+
+We recommend that you protect all of your Google Cloud credentials from unintended access. These credentials include but are not limited to the following:
+
+- Service credentials:
+ - Service account private keys (JSON and p12 files)
+ - API keys
+ - OAuth2 client ID secrets
+- User credentials that are created and managed on developer workstations or other computers:
+ - Google Cloud CLI credentials
+ - Application Default Credentials
+ - Browser cookies
+
+Google Cloud CLI credentials are stored in the user's home directory. You can list them in Google Cloud CLI using the `gcloud auth list` command. Application Default Credentials are stored on the developer's workstation. Browser cookies are browser-specific, but are typically stored on the developer's workstation.
+
+If you suspect that any of your credentials have been compromised, you must take immediate action to limit the impact of the compromise on your Google Cloud account.
+
+## Monitor for credential compromise
+
+To monitor for potential compromise, consider the following:
+
+- Monitor for suspicious account activity such as privilege escalation and multiple account creations. Monitor for these activities using Cloud Audit Logs, Policy Intelligence and Security Command Center. Use the following Security Command Center services and capabilities:
+ - Event Threat Detection to identify threats that are based on administrator activities, Groups changes, and Identity and Access Management (IAM) permission changes.
+ - Sensitive Actions Service to track actions in your organization, folders, and projects that could be damaging to your business if they are taken by a malicious actor.
+ - Cloud Infrastructure Entitlement Management (CIEM) to manage access for identities and generate findings for misconfigurations.
+- Monitor user logins in Google Workspace and Cloud Identity. To better track issues, consider exporting the logs to Cloud Logging.
+- Monitor for secrets in your code repositories, using tools such as Anomaly Detection or secret scanning.
+- Monitor for anomalies in service account key usage using Cloud Monitoring or CIEM.
+
+Ensure that your security operations center (SOC) is notified promptly and has the playbooks, tools, and access that are required to respond quickly to a suspected credential compromise. Use the Security Command Center Enterprise tier to enable SIEM and SOAR capabilities such as playbooks, response workflows, and automated actions. You can also integrate Security Command Center with your existing SIEM or import logs into Google Security Operations for further analysis.
+
+## Protect your Google Cloud resources from a compromised credential
+
+Complete the steps in the following sections as soon as you can to help protect your resources if you suspect a credential is compromised.
+
+### Revoke and reissue credentials
+
+If you suspect a credential is compromised, revoke and re-issue it. Proceed carefully to ensure you don't suffer a service outage as a result of revoking credentials.
+
+In general, to reissue credentials, you generate a new credential, push it to all services and users that need it, and then revoke the old credential.
+
+The following sections provide specific instructions for each type of credential.
+
+#### Replace a service account key
+
+1. In the Google Cloud console, go to the Service accounts page.
+2. Locate the affected service account.
+3. Create a new key for the service account.
+4. Push the new key to all the locations in which the old key was in use.
+5. Delete the old key.
+
+Important: Deleting a service account key does not revoke short-lived credentials that were issued based on the key. To revoke a compromised short-lived credential, you must disable or delete the service account that the credential represents. If you do so, any workload that uses the service account will immediately lose access to your resources.
+
+#### Regenerate API keys
+
+1. In the Google Cloud console, go to the Credentials page.
+2. Create a new API key using the Create credentials button. Configure the new key to be the same as the compromised API key. The restrictions on the API key must match; otherwise you might suffer an outage.
+3. Push the API key to all locations in which the old key was in use.
+4. Delete the old key.
+
+#### Reset an OAuth2 client ID secret
+
+Changing a client ID secret will cause a temporary outage while the secret is rotated.
+
+1. In the Google Cloud console, go to the Credentials page.
+2. Select the compromised OAuth2 client ID and edit it.
+3. Click Reset Secret.
+4. Push the new secret to your application.
+
+#### Remove Google Cloud CLI credentials as an administrator
+
+As a Google Workspace administrator, remove access to Google Cloud CLI from the user's list of connected apps.
+
+When the user accesses Google Cloud CLI again, it will automatically ask them to re-authorize the application.
+
+#### Remove Google Cloud CLI credentials as a user
+
+1. Open the list of apps with access to your Google Account.
+2. Remove Google Cloud CLI from the list of connected apps.
+
+When you access Google Cloud CLI again, it will automatically ask you to re-authorize the application.
+
+#### Revoke Application Default Credentials as an administrator
+
+If you suspect that an Application Default Credential is compromised, you can revoke it. This procedure can cause a temporary outage until the credentials file is recreated.
+
+As a Google Workspace administrator, remove access to the Google Auth Library from the user's list of connected apps.
+
+#### Revoke Application Default Credentials as a user
+
+If you suspect that an Application Default Credential that you created is compromised, you can revoke it. This procedure can cause a temporary outage until the credentials file is recreated. This procedure can only be completed by the owner of the compromised credential.
+
+1. Install and initialize the Google Cloud CLI, if you haven't already.
+2. Authorize gcloud CLI with your user identity, not with a service account:
+ gcloud auth login
+3. Revoke the credentials:
+ gcloud auth application-default revoke
+4. Optionally, delete the `application_default_credentials.json` file. The location depends on your operating system:
+ - Linux, macOS: `$HOME/.config/gcloud/`
+ - Windows: `%APPDATA%\gcloud\`
+5. Recreate the credentials file:
+ gcloud auth application-default login
+
+#### Invalidate browser cookies as an administrator
+
+If you suspect browser cookies are compromised, Google Workspace administrators can sign a user out of their account.
+
+In addition, immediately force a password change.
+
+These actions invalidate all existing cookies, and the user is asked to sign in again.
+
+#### Invalidate browser cookies as a user
+
+If you suspect browser cookies are compromised, sign out of your Google Account and change your password immediately.
+
+These actions invalidate all your existing cookies. The next time you access Google Cloud, you must sign in again.
+
+### Look for unauthorized access and resources
+
+After you revoke compromised credentials and restored your service, review all access to your Google Cloud resources. You can use Logging or Security Command Center.
+
+In Logging, complete the following:
+1. Examine your audit logs in the Google Cloud console.
+2. Search all potentially affected resources, and make sure that all account activity (especially related to the compromised credentials) are as expected.
+
+In Security Command Center, complete the following:
+1. In the Google Cloud console, go to the Security Command Center Findings page.
+2. If necessary, select your Google Cloud project or organization.
+3. In the Quick filters section, click an appropriate filter to display the finding that you need in the Findings query results table.
+4. To view details of a specific finding, click the finding name under Category. The finding details pane expands to display a summary of the finding's details.
+5. To display all findings that were caused by the same user's actions:
+ 1. On the finding details pane, copy the email address next to Principal email.
+ 2. Close the pane.
+ 3. In Query editor, enter the following query:
+ access.principal_email=""USER_EMAIL""
+ Replace USER_EMAIL with the email address that you previously copied.
+
+### Delete all unauthorized resources
+
+Make sure that there are no unexpected resources, such as VMs, App Engine apps, service accounts, Cloud Storage buckets, and so forth, that the compromised credential could access.
+
+After you are satisfied that you have identified all unauthorized resources, you can choose to delete these resources immediately. This is especially important for Compute Engine resources, because attackers can use compromised accounts to exfiltrate data or otherwise compromise your production systems.
+
+Alternatively, you can try to isolate unauthorized resources to allow your own forensics teams to perform additional analysis.
+
+## Best practices to avoid compromised credentials
+
+### Separate credentials from code
+
+Manage and store your credentials separately from your source code. It is extremely common to accidentally push both credentials and source code to a source management site like GitHub, which makes your credentials vulnerable to attack.
+
+To stop keys from being committed to your GitHub repositories, consider using tools such as git-secrets.
+
+Use secret management solutions such as Secret Manager and Hashicorp Vault to store your secrets, rotate them regularly, and apply least privilege.
+
+### Implement service account best practices
+
+To help protect service accounts, review the best practices for working with service accounts.
+
+### Limit session lengths
+
+To force periodic re-authentication, limit the time that sessions remain active for Google and Google Cloud accounts.
+
+### Use VPC Service Controls to limit access
+
+To limit the impact of compromised credentials, create service perimeters using VPC Service Controls. When you configure VPC Service Controls, resources inside the perimeter can only communicate with other resources inside the perimeter.",10191,1568
+src010,Cybersecurity for Small Business,Federal Trade Commission (FTC),https://www.ftc.gov/business-guidance/small-businesses/cybersecurity,Government Cybersecurity Guidance,2025,src010_ftc_cybersecurity_small_business.txt,"small business cybersecurity, NIST CSF, email authentication, remote access security, vendor security, phishing, ransomware, cyber insurance","Cybersecurity Basics
+Cybercriminals target companies of all sizes. Knowing some cybersecurity basics and putting them into practice will help you protect your business and reduce the risk of a cyberattack.
+
+Protect your data.
+Update software and back up files regularly.
+Set a schedule for updating programs, apps, web browsers, and operating systems. Turn on automatic updates.
+Make it a habit to back up important files regularly. Save your backups in the cloud or on an external hard drive.
+Maintain strong physical security.
+Store paper files or electronic devices with sensitive information in a locked cabinet or room. Limit access to this space to employees who need it.
+Only keep the data you need. If you don’t need documents with sensitive data, shred them before throwing them away. If the data’s stored on a device, use factory reset or software to erase it. Don’t rely on “delete” alone – that doesn’t necessarily remove the files completely.
+Protect devices with strong passwords, and don’t leave devices unattended in public places.
+Require strong passwords to access devices and your network.
+A strong password is at least 12 characters. When it comes to passwords, the longer, the stronger. You may want to use a passphrase, or a series of random words separated by spaces.
+Never reuse passwords and don’t share them on the phone, in texts, or by email.
+Protect against password-guessing (brute-force) attacks by limiting the number of unsuccessful login attempts.
+Encrypt devices, media, and data.
+Encrypt devices and other media that contain sensitive personal information. This includes laptops, tablets, smartphones, removable drives, backup tapes, and cloud storage solutions.
+Also be sure to encrypt any sensitive data you send outside of the company, like data you send to an accountant.
+Use multi-factor authentication. Require multi-factor authentication to protect sensitive information. Multi-factor authentication requires users to take additional steps to log on beyond just inputting a password, like:
+Entering a time-sensitive code that appears on an authenticator app on a user’s smartphone, or entering a unique passcode sent to the user’s email address.
+Inserting a hardware token – like a USB device that generates temporary codes – into a user’s computer.
+Using a smartcard such as a Personal Identity Verification (PIV) card.
+Protect your wireless network.
+Secure your router. After you set up a router, change the default username and password, turn off remote management, and log out of the administrator account.
+Use at least WPA2 encryption. Make sure your router offers WPA2 or WPA3 encryption, and that it’s turned on. Encryption protects information sent over your network so it can’t be read by outsiders.
+Limit the devices that can connect to your network. Limit your primary business network to business-owned, operated, or managed devices.
+If you need Wi-Fi access for guests, employee personal devices, or the public, you can follow step-by-step prompts in your network’s admin portal to set up a separate “public” network.
+Password-protect your network. Log into your Wi-Fi admin portal and create a strong password for staff to use to connect business-owned, operated, or managed devices to your network.
+Make smart security business as usual.
+Train your staff. Create a culture of security by training your employees on a regular schedule.
+Update employees as you find out about new risks and vulnerabilities.
+Remind employees to maintain security practices when working from home or on business travel, and make sure your staff knows what to do if equipment or files are lost or stolen.
+Track employee participation and consider blocking network access if employees don’t attend trainings.
+Have an incident response plan. Develop a plan for saving data, running the business, and notifying customers if you experience a breach.
+
+The NIST Cybersecurity Framework
+The National Institute of Standards and Technology (NIST) Cybersecurity Framework (CSF) helps businesses of all sizes — regardless of size, sector, or maturity — better understand, manage, and reduce their cybersecurity risk and protect their networks and data. The latest CSF 2.0 is free, voluntary, and flexible. It is not a one-size-fits-all approach, but it includes an outline of best practices that can help you decide where to focus your time and money.
+
+Put the NIST CSF 2.0 to work in your business in these six areas: Govern, Identify, Protect, Detect, Respond, and Recover. These areas, when considered together, provide a comprehensive view of managing cybersecurity risk. Check out the NIST CSF 2.0 Small Business Quick Start Guide and related resources for more information.
+
+Govern. Establish and monitor your business’ cybersecurity risk management strategy, expectations, and policy.
+Understand your legal, regulatory, and contractual cybersecurity requirements, as well as how cybersecurity risks can disrupt achievement of your business’s mission.
+Document and track your legal, regulatory, and contractual cybersecurity requirements.
+Determine whether cybersecurity insurance is appropriate for your business.
+Assess cybersecurity risks posed by suppliers and other third parties before entering into formal relationships.
+Create, communicate, update, and enforce the company’s cybersecurity policy.
+Identify. Understand what assets your business relies on and identify cybersecurity risks.
+Create, categorize, and maintain an inventory of hardware, software, data, and services your company uses, including laptops, smartphones, point-of-sale devices, programs, applications, and data collected from staff and consumers.
+Identify and document cybersecurity risks to the business, assets, and individuals.
+Assess the effectiveness of the business’s cybersecurity program to identify areas that need improvement.
+Communicate cybersecurity plans, policies, and best practices to all staff and relevant third parties.
+Securely sanitize and destroy data and data storage devices when they’re no longer needed.
+Create a cybersecurity incident response plan.
+Protect. Implement safeguards to prevent or reduce cybersecurity risks.
+Control who logs on to your network and uses your computers and other devices.
+Require multi-factor authentication for all employees, contractors, and others who access your network and devices.
+Update security software regularly, automating those updates if possible. Software updates can provide critical security fixes and patches for vulnerabilities.
+Limit access to sensitive assets. Restrict sensitive information access to only those who need it to do their jobs.
+Use security software to protect data.
+Change default manufacturer passwords.
+Encrypt sensitive data at rest and in transit.
+Regularly backup data.
+Train everyone who uses your computers, devices, and network to recognize common attacks and perform basic cyber hygiene tasks. You can help employees understand their personal risk in addition to their crucial role in the workplace.
+Detect. Find and analyze possible cybersecurity attacks or compromises.
+Monitor your computers, devices, and software for unauthorized access.
+Investigate any unusual activities on your network or by your staff.
+Check your network for unauthorized users or connections.
+Respond. Have plans in place before an incident happens and be ready to execute them in coordination with relevant third parties as required by laws, regulations, or policies while keeping your business up and running. Have the following plans in place and test them regularly:
+Incident Response Plan: How will your business respond to a security incident?
+Disaster Recovery Plan: How will your business respond to an unplanned event and resume operations?
+Business Continuity Plan: How will your business continue to operate during and after a disruption.
+Recover. After an attack, restore assets and operations that were impacted by a cybersecurity incident.
+Keep employees, customers, and other key stakeholders informed of your response and recovery activities.
+Update your cybersecurity policy and plan with lessons learned.
+
+Email Authentication
+Some web host providers let you set up your company’s business email using your domain name (which you may think of as your website name). For example, your domain name might look like yourbusiness.com, and your email may look like name@yourbusiness.com. Without protections in place, scammers can use your domain name to send phishing emails that look like they’re from your business.
+
+You can help protect your business and customers by using email authentication technology, which makes it a lot harder for scammers to spoof your company’s email. It works by allowing a receiving server to verify emails from your company. Emails from imposters are either blocked or sent to a quarantine folder for further review.
+
+What to know.
+If your business email uses your company’s domain name, make sure your email provider has these three email authentication tools:
+Sender Policy Framework (SPF). SPF verifies that a mail server is allowed to send email for a given domain.
+Domain Keys Identified Mail (DKIM). DKIM puts a digital signature on outgoing mail so servers can verify that an email from your domain was sent from your organization’s servers and hasn’t been tampered with in transit.
+Domain-based Message Authentication, Reporting & Conformance (DMARC). DMARC is the third essential tool for email authentication. SPF and DKIM verify the address the server uses “behind the scenes.” DMARC verifies that this address matches the “from” address you see. It also lets you tell other servers what to do when they get an email that looks like it came from your domain, but the receiving server has reason to be suspicious (based on SPF or DKIM). You can have receiving servers reject the email, flag it as spam, or take no action. You also can set up DMARC so that you’re notified when this happens.
+It takes some expertise to configure these tools so they work as intended and don’t block legitimate emails. Choose an email provider that can set them up if you don’t have the technical knowledge.
+
+What to do if your email is spoofed.
+Email authentication lets you know you if someone spoofes your company’s email. If you get a notification that your email has been spoofed:
+Report it. Report the scam to local law enforcement, the FBI’s Internet Complaint Crimes Center at IC3.gov, and the FTC at ReportFraud.ftc.gov. You can also forward phishing emails to reportphishing@apwg.org.
+Notify your customers. If you find out scammers are impersonating your business, tell your customers as soon as possible. If you email your customers, send an email without hyperlinks. You don’t want your notification email to look like a phishing scam. Remind customers not to share any personal information through email or text. If your customers’ data was stolen, direct them to IdentityTheft.gov to get a recovery plan.
+Alert your staff. Give your staff guidance on how to respond to customers. Take this opportunity to update your security practices and train your staff about cyberthreats.
+
+Secure Remote Access
+Employees and vendors may need to connect to your network remotely. Put your network’s security first. Require employees and vendors to follow strong security standards before they connect to your network. Give them the tools to make security part of their work routine.
+
+How to protect devices.
+Whether employees or vendors use company-issued or personal devices to connect remotely to your network, those devices should be secure. Follow these tips to increase the security of your devices, and make sure your employees and vendors do as well:
+Router security. Change any pre-set router passwords and the default name of your router. Keep the router’s software up to date. Consider signing up for email alerts (if offered) or set a schedule to visit the router’s website to check for updates.
+Encryption. Consider enabling full-disk encryption for laptops and other mobile devices that connect remotely to your network. Check your operating system for this option, which will protect any data stored on the device if it’s lost or stolen. This is especially important if the device stores any sensitive personal information.
+Smartphone settings. Change smartphone settings to stop automatic connections to public Wi-Fi.
+Software updates. Keep all software up to date on any device that connects to your network, including mobile devices.
+
+Connecting to the network remotely.
+Require employees and vendors to use secure connections when connecting remotely to your network.
+Consider creating a Virtual Private Network (VPN) for employees and vendors to use. VPNs can help protect your business from outside attacks.
+Employees and vendors should use a router with WPA2 or WPA3 encryption when connecting from their homes. Encryption protects information sent over a network so that outsiders can’t read it. WPA2 and WPA3 are the only encryption standards that will protect information sent over a wireless network.
+
+Maintaining security.
+Train your staff.
+Include information on secure remote access in regular trainings and new staff orientations.
+Have policies in place that cover basic cybersecurity. Give copies to your employees and explain the importance of following them.
+Before letting any device connect to your network, make sure it meets your security requirements.
+Tell your staff about the risks of public Wi-Fi.
+Give your staff tools to help maintain security.
+Require employees to use unique, complex network passwords and avoid unattended, open workstations.
+Require multi-factor authentication to access areas of your network that have sensitive information. MFA requires users to take additional steps beyond logging in with a password, like using an authenticator app, USB token, PIV card, or a unique passcode sent to a user’s email address.
+If you offer Wi-Fi on your business premises for guests and customers, make sure it’s separate from and not connected to your business network.
+Include provisions for security in your vendor contracts, especially if the vendor will be connecting remotely to your network.
+
+Hiring a Web Host
+Whether you’re upgrading a website or launching a new business, there are many web hosting options. When comparing services, make security a priority.
+
+What to look for.
+Transport Layer Security (TLS). The service you choose should include the latest version of TLS, which will help protect your customers’ privacy. When TLS is correctly implemented, your URL will begin with https://. TLS also helps make sure the information sent to your website is encrypted. That’s especially important if you ask customers for sensitive information, like credit card numbers or passwords.
+Email authentication. Some web host providers let you set up your company’s business email using your domain name. If you don’t have email authentication, scammers can impersonate your domain name and send emails that look like they’re from your business.
+When your business email is set up using your company’s domain name, make sure that your web host can give you these three email authentication tools: Sender Policy Framework (SPF); Domain Keys Identified Mail (DKIM); and Domain-based Message Authentication, Reporting & Conformance (DMARC).
+Certain well-known email services, such as Outlook or Gmail, guarantee that the email system comes with SPF, DKIM, and DMARC authentication methods.
+Software updates. Many web host providers offer pre-built websites or software packages designed to make it quick and easy to set up your company’s website. As with any software, it’s essential that you use the latest versions with up-to-date security patches. Make sure you know how to keep the website’s software up to date.
+Website management. Clarify from the beginning who will manage your website after it’s built. If a web host provider is managing your website, you may have to go through that provider to make changes.
+
+Vendor Security
+Your business vendors may have access to sensitive information about your business or customers. Make sure they secure their own computers and networks.
+
+How to monitor your vendors.
+Put it in writing. Include provisions for security – including plans to evaluate and update controls in response to changing threats – in your vendor contracts.
+If there are specific security standards you want your vendor to follow, be specific in your contract and make the terms non-negotiable.
+Consider how you want your vendors to handle data, including how they can use it, share it, or sell it, how long they can keep it, and procedures for deletion.
+Verify compliance. Establish processes to conﬁrm that vendors follow your rules. Don’t just take their word for it. An assessment conducted by a third party can be a good way to confirm compliance.
+Make changes as needed. Cybersecurity threats change rapidly. Make sure vendors keep their security up to date.
+
+How to protect your business.
+Control access. Put controls on databases with sensitive information. Limit access to a need-to-know basis, and only for the time the vendor needs to do the job. Consider creating a separate database that only holds the datapoints the vendor needs to prevent it from accessing other sensitive information.
+Safeguard your data. Use properly-conﬁgured strong encryption. This protects sensitive information as it’s transferred and stored.
+Secure your network. Require strong passwords, the longer the stronger. You may want to use a passphrase, or a series of random words separated by spaces. Never reuse passwords, don’t share them, and limit unsuccessful login attempts to prevent password-guessing attacks.
+Use multi-factor authentication. Make vendors take additional steps beyond just logging in with a password to access your network (authenticator apps, unique passcodes, tokens, PIV cards, etc.).
+
+What to do if a vendor has a security breach.
+Contact the authorities and report to relevant industry regulators. Report the attack right away to your local police department. If they’re not familiar with investigating information compromises, contact your local FBI office. Also report the attack to your industry’s regulators.
+Confirm the vendor has a fix. Depending on the severity of the breach, you may want to cut off access until the vendor fixes the vulnerabilities and ensures your information will be safe. Investigate your network to confirm that the threat actor didn’t use the vendor to get unauthorized access.
+Notify customers. If data or personal information was compromised, make sure you notify the affected parties so they can protect themselves from identity theft.
+
+Cyber Insurance
+Recovering from a cyberattack can be costly. Cyber insurance can help protect your business against losses. If you’re considering cyber insurance, discuss what policy would best ﬁt your company’s needs, including whether you should go with ﬁrst-party coverage, third-party coverage, or both, with your insurance agent.
+
+First-party cyber coverage protects your data, including employee and customer information. This coverage typically includes your business’s costs related to:
+Legal counsel to determine your notiﬁcation and regulatory obligations.
+Recovery and replacement of lost or stolen data.
+Customer notiﬁcation and call center services.
+Lost income due to business interruption.
+Crisis management and public relations.
+Cyberextortion and fraud.
+Forensic services to investigate the breach.
+Fees, ﬁnes, and penalties related to the cyber incident.
+
+Third-party cyber coverage generally protects you from liability if a third party brings claims against you. This coverage typically includes:
+Payments to people aﬀected by the breach.
+Claims and settlement expenses relating to disputes or lawsuits.
+Losses related to defamation and copyright or trademark infringement.
+Costs for litigation and responding to regulatory inquiries.
+Other settlements, damages, and judgments.
+Accounting costs.
+
+Common Cyberattacks
+
+Phishing
+How phishing works.
+You get an email or text. It seems to be from someone you know, and it asks you to click a link, or give your password, business bank account, or other sensitive information.
+It looks real. It’s easy to spoof logos and make up fake email addresses. Scammers use familiar company names or pretend to be someone you know.
+It’s urgent. The message pressures you to act now, or something bad will happen.
+What happens next. If you click on a link, download an attachment, or respond, different things could happen.
+Scammers could install ransomware or other programs that can lock you out of your data and spread to the entire network. If you share passwords, scammers now have access to all those accounts.
+A link could open a malicious webpage that looks legitimate and asks you for sensitive information like credentials or banking information. If you share that information, scammers now have it.
+What you can do. Before you click on a link, download an attachment, or share your sensitive business information:
+Check it out. Look up the website or phone number for the company or person behind the text or email. Make sure that you’re connecting with the real company and not about to download malware or talk to a scammer.
+Check the email for the correct spelling, proper punctuation, and standard spacing. Sometimes glaring errors can point to a potentially malicious email.
+If you right-click on the sender’s email address, you can see their true email address and check for spoofing. If what you see doesn’t appear to be a valid company address, that can be a red flag.
+Hover over links before you click. The URL will either appear near the mouse or in the bottom left-hand corner of the reading pane. This can help you determine the legitimacy of the email.
+If you’re asked to login to your account or customer portal, don’t use the link provided in the email or text you received. Instead, go to the company’s website on your own and login to view your account.
+Search for the company’s security policies. Most companies have certain types of data that they will never ask customers for over phone or email for security reasons.
+Talk to someone. Talking to a colleague or friend might help you figure out if the request is real or a phishing attempt.
+Make a call if you’re not sure. Pick up the phone and call the vendor, colleague, or client who sent the email. Confirm that they really need the requested information. Use a number you know to be correct, not the number in the email or text.
+
+How to protect your business.
+Back up your data. Regularly back up your data and make sure those backups are not connected to the network. That way, if a phishing attack happens and hackers access your network, you can restore your data. Make data backup part of your routine business operations.
+Keep all security up to date. Always install the latest security patches and updates. Utilize other security tools, like email authentication and intrusion prevention software, and turn on automatic updates when you can.
+Alert your staff. Phishing scammers change their tactics often, so make sure you include tips for spotting the latest schemes in your regular training. Consider running phishing simulations to make sure your staff is prepared.
+Deploy a safety net and give employees a way to report. Use email authentication technology to help prevent phishing emails from reaching your company’s inboxes in the first place. Make sure employees know how to report emails as spam or phishing if they receive communications they think may be suspicious.
+
+If you encounter a phishing scheme:
+Alert others. Talk to your colleagues and share your experience. Phishing attacks often happen to more than one person in a company.
+Limit the damage. Immediately change any compromised passwords and disconnect any computer or device that’s infected with malware from the network.
+Follow your company’s procedures. These may include notifying specific people in your organization or contractors that help you with IT.
+Notify customers. If data or personal information was compromised, make sure you notify the affected parties. They could be at risk of identity theft.
+Report it. Forward phishing emails to reportphishing@apwg.org. Inform the company or person that was impersonated about the phishing scheme. And report it to the FTC at ReportFraud.ftc.gov.
+
+Ransomware
+How it happens. Cybercriminals start ransomware attacks in different ways.
+Most ransomware attacks start with phishing or scam emails with links and attachments that put your data and network at risk.
+Cybercriminals can also exploit server vulnerabilities to access your network.
+Infected websites can automatically download malicious software onto your computer.
+Online ads may contain malicious code, even on websites you know and trust.
+Protocols designed to provide remote access to computers, such as remote desktop protocol (RDP) and virtual networking computing (VNC), may allow cybercriminals to gain access to computers to download malicious software.
+
+How to protect your business.
+Have a plan to keep your business up and running after a ransomware attack and share it with everyone who needs to know.
+Regularly save important files and a full backup of your environment (files, programs, current operating system) to a drive or server that’s not connected to your network.
+Keep your security up to date. Install the latest patches and updates and use additional means of protection like email authentication and intrusion prevention software. If you can, set everything to update automatically.
+Teach your staff how to avoid phishing scams and show them some of the common ways computers and devices become infected. Include tips for spotting and protecting against ransomware in your regular orientation and training.
+
+What to do if you’re attacked.
+Limit the damage. Immediately disconnect infected devices from your network without powering them down. Certain information useful for investigation may be lost if you power down devices.
+Launch an investigation. Use experienced IT or cybersecurity staff or contract a third-party cybersecurity company to investigate the breach. The investigation should determine who the hacker is, how they gained access, what data or systems they accessed, and other relevant details. The investigation team can also help you quarantine affected computers from the network, so the rest of your network is protected. The team should also help with mitigation activities, including fixing the vulnerability or issue that allowed the hacker to breach the company.
+Contact the authorities. Report the attack to your local FBI office and appropriate industry regulators.
+Keep your business running. Now’s the time to implement that plan you created. Having your data backed up will help.
+Consider how to handle ransom demands. Law enforcement doesn’t recommend paying ransom, but it’s up to you to determine whether the risks and costs of paying are worth the possibility of getting your files back or having sensitive information exposed. Remember that paying ransom does not guarantee you get your data back. If your business regularly backs up and stores your data off your network, you can restore files from those backups.
+Notify customers. If your data or personal information was compromised, make sure you notify the affected parties. They could be at risk of identity theft.
+
+Business Email Imposters
+Scammers do this to get credentials, like usernames and passwords, and bank account numbers, or to get someone to send them money. If this happens, your company has a lot to lose.
+
+How to protect your business.
+Use email authentication. When you set up your business’s email, make sure the email provider offers email authentication technology. That way, when you send an email from your company’s server, the receiving servers can confirm that the email is really from you. If it’s not, the receiving servers may block the email and foil a business email imposter.
+Keep your security up to date. Always install the latest patches and updates. Set them to update automatically. Use other tools and technology to help, like intrusion prevention software, which checks your network for suspicious activity and sends you alerts if it finds any.
+Train your staff. Teach employees how to avoid scams and show them some of the common ways attackers can infect computers and devices with malware. Include tips for spotting and protecting against cyberthreats in your regular employee trainings and communications.
+Implement verification policies. Put internal policies in place for verifying certain requests. For example, require your employees to call and confirm wire transfer requests that they receive through email.
+Give people a way to report issues. Include steps on your website that people can follow to verify whether an email is coming from your company or report a spoofed company email.
+
+What to do if someone spoofs your email.
+Report it. Report the scam to local law enforcement, the FBI’s Internet Complaint Crimes Center at IC3.gov, and the FTC at ReportFraud.ftc.gov. Forward phishing emails to reportphishing@apwg.org.
+Notify your customers. If you find out scammers are impersonating your business, tell your customers as soon as possible. If you email your customers, don’t include hyperlinks. You don’t want your notification email to look like a phishing scam. Remind customers not to share any personal information through email or text. If your customers’ data was stolen, direct them to IdentityTheft.gov to get a recovery plan.
+Alert your staff. Take this opportunity to update your security practices and train your staff about cyberthreats.
+
+Tech Support Scams
+How the scam works. The scammers may pretend to be from a well-known tech company, like Microsoft. They use technical terms to convince you that there are problems with your computer. They may ask you to open files or run a scan on your computer, and then tell you those files or the scan results show a problem…but there isn’t one. The scammers may then:
+Ask you to give them remote access to your computer, which lets them access all information stored on it, and on any network connected to it.
+Try to enroll you in a worthless computer maintenance or warranty program.
+Install malware that gives them access to your computer and sensitive data, like usernames and passwords.
+Try to sell you software or “repair” services and then ask for credit card information so they can bill you.
+Direct you to websites and ask you to enter credit card, bank account, and other personal information.
+
+How to protect your business.
+If a caller says your computer has a problem, hang up. A tech support call you don’t expect is likely a scam, even if the number is local or looks legitimate. Scammers use fake caller ID information to look like local businesses or trusted companies.
+If you get a pop-up message to call tech support, ignore it. Some pop-up messages about computer issues are legitimate, but do not call a number or click on a link that appears in a pop-up message warning you of a computer problem.
+If you’re worried about a virus or other threat, call your security software company directly, using the phone number on company’s website, the sales receipt, or the product packaging. Or consult a trusted security professional.
+Never give someone your password, and don’t give remote access to your computer to someone who contacts you unexpectedly.
+
+What to do if you’re scammed.
+If you shared your password with a scammer, change it on every account that uses that password. Remember to use unique passwords for each account and service. Consider using a password manager.
+Get rid of malware. Update or download legitimate security software. Scan your computer and delete anything the software says is a problem. If you need help, consult a trusted security professional.
+If the affected computer is connected to your network, disconnect it by turning off Wi-Fi to the computer or unplugging the ethernet cord. Then, you or a security professional should check the entire network for intrusions.
+If you bought bogus services, ask your credit card company to reverse the charges, and check your statement for any charges you didn’t approve. If you provided credit card information to a scammer, ask your credit card company to cancel your card and send you a new one. Keep checking your credit card statements to make sure the scammer doesn’t try to re-charge you.
+Report the attack right to the FTC at ReportFraud.ftc.gov.",32587,5105

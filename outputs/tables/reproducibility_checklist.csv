@@ -1,0 +1,15 @@
+item,status
+notebook_exists,True
+raw_sources_exist,True
+source_metadata_exists,True
+cleaned_documents_exist,True
+chunks_exist,True
+evaluation_queries_exist,True
+retrieved_chunks_exist,True
+generated_answers_exist,True
+evaluation_scores_exist,True
+error_analysis_exists,True
+figures_exist,True
+readme_exists,True
+requirements_exists,True
+env_example_exists,True

@@ -1,0 +1,5 @@
+,context_relevance_mean,answer_relevance,faithfulness,citation_coverage,overall_score
+mean,0.6174,0.7637,0.6274,1.0,0.6957
+min,0.5408,0.6715,0.568,1.0,0.6558
+max,0.689,0.8731,0.7401,1.0,0.7622
+std,0.0405,0.055,0.0582,0.0,0.0313

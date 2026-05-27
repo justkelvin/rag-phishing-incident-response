@@ -1,0 +1,66 @@
+query_id,query,category,answer,model,temperature,max_output_tokens,error,generated_at
+Q1,What should we do after an employee clicks a phishing link?,Initial phishing response,"To respond to a clicked phishing link, you must immediately take steps to limit damage, follow internal protocols, and report the incident.
+
+1. Change any compromised passwords immediately and disconnect any infected computers or devices from the network (Cybersecurity for Small Business).
+2. Follow your organization's established procedures, such as notifying specific personnel or IT contractors (Cybersecurity for Small Business).
+3. Notify affected customers if data or personal information was compromised to mitigate the risk of identity theft (Cybersecurity for Small Business).
+4. Report the incident by forwarding the phishing email to reportphishing@apwg.org and informing the organization that was impersonated (Cybersecurity for Small Business).
+5. Report suspicious messages to the NCSC (Small organisations guide to cyber security).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:09:17.507896
+Q2,How should a small company respond to credential theft after a phishing email?,Credential compromise,"A company should respond to credential theft by remediating compromised accounts, isolating affected devices, and notifying relevant stakeholders.
+
+1. Re-provision suspected or confirmed compromised user accounts and audit account access to ensure malicious actors no longer have access (Phishing Guidance: Stopping the Attack Cycle at Phase One).
+2. Immediately change compromised passwords and disconnect any infected devices or affected workstations from the network (Cybersecurity for Small Business; Phishing Guidance: Stopping the Attack Cycle at Phase One).
+3. Notify affected customers if data was compromised using emails without hyperlinks and direct them to IdentityTheft.gov (Cybersecurity for Small Business).
+4. Report the incident by forwarding phishing emails to reportphishing@apwg.org and informing the impersonated party (Cybersecurity for Small Business).
+5. Alert staff, provide guidance on customer responses, and update security practices and training (Cybersecurity for Small Business).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:10:51.114665
+Q3,How should we handle spear-phishing attempts against executives?,Spear phishing,"The provided context does not specifically address spear-phishing or executive-targeted attacks, but general phishing attempts should be managed through technical prevention and rapid incident remediation.
+
+1. Implement strong password policies, DNS filtering, and anti-virus solutions to block malicious sites and mitigate malware (Phishing Guidance: Stopping the Attack Cycle at Phase One).
+2. Use VPNs with MFA enabled and consider migrating to managed cloud-based email services (Phishing Guidance: Stopping the Attack Cycle at Phase One).
+3. If a compromise is detected, change passwords, disconnect infected devices, isolate the workstation, re-provision accounts, and audit account access (Cybersecurity for Small Business; Phishing Guidance: Stopping the Attack Cycle at Phase One).
+4. Report the attempt by forwarding phishing emails to reportphishing@apwg.org and informing the impersonated party (Cybersecurity for Small Business).
+5. Notify affected customers if data or personal information was compromised (Cybersecurity for Small Business).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:12:32.399111
+Q4,What evidence should be preserved during a phishing incident investigation?,Evidence preservation,"The provided context does not specify the exact types of evidence, such as email headers, malicious attachments, or system logs, that should be preserved during a phishing investigation.
+
+* Isolate the affected workstation immediately after the detection of a phishing attack (Phishing Guidance: Stopping the Attack Cycle at Phase One).
+* Utilize forensic services to investigate the breach (Cybersecurity for Small Business).
+* Maintain regular data backups that are not connected to the network to ensure data can be restored (Cybersecurity for Small Business).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:13:15.444568
+Q5,How should users report suspected phishing emails inside an organization?,User reporting,"Users should follow their organization's established procedures, which may include notifying specific personnel or IT contractors.
+
+1. Follow company procedures, such as notifying specific people in the organization or IT contractors (Cybersecurity for Small Business).
+2. Forward phishing emails to reportphishing@apwg.org (Cybersecurity for Small Business).
+3. Inform the company or person that was impersonated about the phishing scheme (Cybersecurity for Small Business).
+4. If the organization's email is being spoofed, report the scam to local law enforcement, the FBI’s Internet Complaint Crimes Center at IC3.gov, and the FTC at ReportFraud.ftc.gov (Cybersecurity for Small Business).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:14:28.079105
+Q6,What should an administrator do when a Microsoft 365 mailbox is compromised?,Microsoft 365 compromise,"An administrator should immediately block access to the account, preferably by disabling the user account, and then investigate the account and its associated services.
+
+* Disable the affected user account immediately to block access while the investigation is conducted (Respond to a compromised cloud email account).
+* Investigate the compromised account and its associated services, such as SharePoint folders or OneDrive files (Respond to a compromised cloud email account).
+* Check for suspicious inbox rules, such as those that automatically forward email to unknown addresses (Respond to a compromised cloud email account).
+* Review the mailbox for symptoms of compromise, including missing or deleted emails and suspicious email message signatures (Respond to a compromised cloud email account).
+
+The provided context mentions that there are multiple steps to address persistence and regain control, but only ""Step 1: Disable the affected user account"" is explicitly listed.",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:15:29.043958
+Q7,What steps should be taken to secure a compromised Google Workspace account?,Google Workspace compromise,"To secure a compromised Google Workspace account, administrators should suspend the account, force a password change, and revoke access to cookies and connected applications.
+
+*   Temporarily suspend the suspected compromised user account to prevent unauthorized access and reset sign-in cookies and OAuth tokens (Identify and secure compromised accounts).
+*   Sign the user out of their account and immediately force a password change to invalidate all existing browser cookies (Protect your Google Cloud resources from compromised credentials).
+*   Remove access to the Google Auth Library from the user's list of connected apps (Protect your Google Cloud resources from compromised credentials).
+*   Work with the affected user to complete the end-user Gmail security checklist (Identify and secure compromised accounts).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:16:01.366916
+Q8,What should be included in a phishing incident response playbook for a small business?,Incident response planning,"A phishing incident response playbook should include procedures for containment, notification, and reporting.
+
+1. Change compromised passwords immediately and disconnect any device infected with malware from the network (Cybersecurity for Small Business).
+2. Follow company procedures to notify internal personnel or IT contractors (Cybersecurity for Small Business).
+3. Notify affected customers if personal information or data was compromised (Cybersecurity for Small Business).
+4. Forward phishing emails to reportphishing@apwg.org and inform the person or company that was impersonated (Cybersecurity for Small Business).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:16:41.895221
+Q9,When should customers or affected parties be notified after a phishing-related data compromise?,Customer notification,"Customers should be notified as soon as possible if their data or personal information has been compromised.
+
+* Notify affected parties if data or personal information was compromised to mitigate the risk of identity theft (Cybersecurity for Small Business).
+* Send notification emails without hyperlinks so the message does not resemble a phishing scam (Cybersecurity for Small Business).
+* Direct customers whose data was stolen to IdentityTheft.gov to obtain a recovery plan (Cybersecurity for Small Business).
+* Remind customers not to share any personal information through email or text (Cybersecurity for Small Business).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:17:12.069862
+Q10,What practical controls can reduce phishing risk for small and mid-sized organizations?,SME phishing prevention,"Small and mid-sized organizations can reduce phishing risk by implementing multi-factor authentication, user awareness training, strong password policies, and technical defenses such as DNS filtering and anti-virus solutions.
+
+1. Activate strong Multi-Factor Authentication (MFA) to protect internet-facing business accounts (Phishing Guidance: Stopping the Attack Cycle at Phase One).
+2. Implement a standard anti-phishing training program and require employees to review training materials annually (Phishing Guidance: Stopping the Attack Cycle at Phase One).
+3. Enforce strong password policies that require minimum character length, numbers, special characters, and case sensitivity, while prohibiting the recycling of previously used passwords (Phishing Guidance: Stopping the Attack Cycle at Phase One).
+4. Implement DNS filtering or firewall denylists to block known malicious sites (Phishing Guidance: Stopping the Attack Cycle at Phase One).
+5. Deploy anti-virus solutions to mitigate malware and prevent execution from malicious email hyperlinks or attachments (Phishing Guidance: Stopping the Attack Cycle at Phase One).",models/gemma-4-26b-a4b-it,0.2,700,,2026-05-26T18:18:00.968580

@@ -1,0 +1,58 @@
+rank,chunk_id,distance,source_id,title,organization,url,chunk_index,text
+1,SRC002_CHUNK_017_acf0fa79,0.30806732177734375,SRC002,Phishing Guidance: Stopping the Attack Cycle at Phase One,"Cybersecurity and Infrastructure Security Agency (CISA), National Security Agency (NSA), Federal Bureau of Investigation (FBI), Multi-State Information Sharing & Analysis Center (MS-ISAC)",https://www.cisa.gov/resources-tools/resources/phishing-guidance-stopping-attack-cycle-phase-one,17,"(VPN) with MFA enabled.
+
+• Consider migrating to managed cloud-based email services from reputable third-party vendors.
+
+INCIDENT RESPONSE
+
+If an organization identifies compromised credentials and/or successful malware from phishing activity, remediate the activity by:
+
+1.
+
+Re-provisioning suspected or confirmed compromised user accounts to prevent malicious actors from maintaining continued access to the environment.
+
+2.
+
+Auditing account access following a confirmed phishing incident to ensure malicious actors no longer have access to the initially impacted account.
+
+3.
+
+Isolating the affected workstation after the detection of a phishing attack."
+2,SRC010_CHUNK_048_2f4a6605,0.34625542163848877,SRC010,Cybersecurity for Small Business,Federal Trade Commission (FTC),https://www.ftc.gov/business-guidance/small-businesses/cybersecurity,48,"agues and share your experience.
+
+Phishing attacks often happen to more than one person in a company.
+
+Limit the damage.
+
+Immediately change any compromised passwords and disconnect any computer or device that’s infected with malware from the network.
+
+Follow your company’s procedures.
+
+These may include notifying specific people in your organization or contractors that help you with IT.
+
+Notify customers.
+
+If data or personal information was compromised, make sure you notify the affected parties.
+
+They could be at risk of identity theft.
+
+Report it.
+
+Forward phishing emails to reportphishing@apwg.org.
+
+Inform the company or person that was impersonated about the phishing scheme."
+3,SRC010_CHUNK_022_c8e1ff9e,0.35788702964782715,SRC010,Cybersecurity for Small Business,Federal Trade Commission (FTC),https://www.ftc.gov/business-guidance/small-businesses/cybersecurity,22,"your business, tell your customers as soon as possible.
+
+If you email your customers, send an email without hyperlinks.
+
+You don’t want your notification email to look like a phishing scam.
+
+Remind customers not to share any personal information through email or text.
+
+If your customers’ data was stolen, direct them to IdentityTheft.gov to get a recovery plan.
+
+Alert your staff.
+
+Give your staff guidance on how to respond to customers.
+
+Take this opportunity to update your security practices and train your staff about cyberthreats."

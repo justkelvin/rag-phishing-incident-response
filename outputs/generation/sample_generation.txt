@@ -1,0 +1,14 @@
+QUERY:
+How should a small company respond to credential theft after a phishing email?
+
+ANSWER:
+A company should respond to credential theft by securing accounts, isolating affected hardware, and notifying relevant stakeholders.
+
+1. Re-provision suspected or confirmed compromised user accounts, change compromised passwords, and audit account access to ensure malicious actors no longer have access (Phishing Guidance: Stopping the Attack Cycle at Phase One; Cybersecurity for Small Business).
+2. Isolate the affected workstation or disconnect any device infected with malware from the network (Phishing Guidance: Stopping the Attack Cycle at Phase One; Cybersecurity for Small Business).
+3. Follow company procedures, such as notifying IT contractors, and inform the person or company that was impersonated (Cybersecurity for Small Business).
+4. Notify affected customers as soon as possible using emails without hyperlinks and direct them to IdentityTheft.gov for recovery plans (Cybersecurity for Small Business).
+5. Forward phishing emails to reportphishing@apwg.org and update security practices and staff training (Cybersecurity for Small Business).
+
+MODEL:
+models/gemma-4-26b-a4b-it
