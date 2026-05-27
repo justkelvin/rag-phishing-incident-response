@@ -254,6 +254,8 @@ Weakest query: `Q6`
 - Demo video: [`video/screen-2026-05-26_22-52-06.mp4`](video/screen-2026-05-26_22-52-06.mp4)
 - Video transcript: [`video/video_transcipt.pdf`](video/video_transcipt.pdf)
 
-## License and Use
+## License
+
+This project is released under the [MIT License](LICENSE).
 
 This repository contains an academic/research implementation and curated references to public cybersecurity guidance. Review the original source terms and your organization's policies before reusing the material in production.
