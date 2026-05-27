@@ -1,0 +1,11 @@
+query_id,category,context_relevance_mean,answer_relevance,faithfulness,citation_coverage,overall_score,limitation_disclosure
+Q1,Initial phishing response,0.627,0.798,0.61,1.0,0.701,False
+Q2,Credential compromise,0.663,0.765,0.653,1.0,0.719,False
+Q3,Spear phishing,0.585,0.734,0.692,1.0,0.701,True
+Q4,Evidence preservation,0.541,0.788,0.568,1.0,0.658,True
+Q5,User reporting,0.62,0.752,0.583,1.0,0.678,False
+Q6,Microsoft 365 compromise,0.629,0.671,0.569,1.0,0.656,False
+Q7,Google Workspace compromise,0.616,0.873,0.74,1.0,0.762,False
+Q8,Incident response planning,0.606,0.794,0.571,1.0,0.68,False
+Q9,Customer notification,0.598,0.752,0.639,1.0,0.691,False
+Q10,SME phishing prevention,0.689,0.709,0.648,1.0,0.711,False

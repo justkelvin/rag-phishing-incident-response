@@ -1,0 +1,6 @@
+metric,mean_score,minimum_score,maximum_score
+Context relevance,0.617,0.541,0.689
+Answer relevance,0.764,0.671,0.873
+Faithfulness,0.627,0.568,0.74
+Citation coverage,1.0,1.0,1.0
+Overall score,0.696,0.656,0.762
