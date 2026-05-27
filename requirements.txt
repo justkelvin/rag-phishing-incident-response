@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+sentence-transformers
+chromadb
+python-dotenv
+google-genai
+ragas
+datasets
+tqdm
+matplotlib
+jupyter
