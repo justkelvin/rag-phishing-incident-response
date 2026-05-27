@@ -1,0 +1,89 @@
+TITLE: Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile (NIST SP 800-61r3)
+ORGANIZATION: National Institute of Standards and Technology (NIST)
+URL: https://doi.org/10.6028/NIST.SP.800-61r3
+SOURCE_TYPE: Government Standard
+YEAR_OR_LAST_UPDATED: 2025
+TOPIC_TAGS: incident response, cybersecurity risk management, incident handling, incident mitigation, continuous monitoring, incident recovery, CSF 2.0
+
+CONTENT:
+2. Incident Response as Part of Cybersecurity Risk Management
+
+This section explains the fundamental concepts of incident response as an integral part of cybersecurity risk management. Section 2.1 explores the incident response life cycle and proposes a new life cycle model based on CSF 2.0 Functions. Section 2.2 discusses incident response roles and responsibilities both inside and outside an organization. Finally, Section 2.3 briefly examines incident response policies, processes, and procedures.
+
+2.1. Incident Response Life Cycle Model
+
+At that time, incidents were relatively rare, the scope of most incidents was narrow and well-defined, and incident response and recovery was usually completed within a day or two. Under those conditions, it was realistic to treat incident response as a separate set of activities performed by a separate team of personnel and to depict all incident response activities as part of a circular life cycle. Formal post-incident activities would identify needed improvements and feed them into the preparation stage, thus starting the cycle again. Incident response activities were typically intermittent rather than continuous.
+
+However, the current state of incident response has greatly changed since then. Today, incidents occur frequently and cause far more damage. Recovering from them often takes weeks or months due to their breadth, complexity, and dynamic nature. Incident response is now considered a critical part of cybersecurity risk management that should be integrated across organizational operations. The lessons learned during incident response should often be shared as soon as they are identified, not delayed until after recovery concludes. Continuous improvement is increasingly necessary for all facets of cybersecurity risk management in order to keep up with modern threats.
+
+Fig. 2 shows a high-level incident response life cycle model based on the six CSF 2.0 Functions, which organize cybersecurity outcomes at their highest level:
+• Govern (GV): The organization’s cybersecurity risk management strategy, expectations, and policy are established, communicated, and monitored.
+• Identify (ID): The organization’s current cybersecurity risks are understood.
+• Protect (PR): Safeguards to manage the organization’s cybersecurity risks are used.
+• Detect (DE): Possible cybersecurity attacks and compromises are found and analyzed.
+• Respond (RS): Actions regarding a detected cybersecurity incident are taken.
+• Recover (RC): Assets and operations affected by a cybersecurity incident are restored.
+
+All six Functions have vital roles in incident response. Govern, Identify, and Protect help organizations prevent some incidents, prepare to handle incidents that do occur, reduce the impact of those incidents, and improve incident response and cybersecurity risk management practices based on lessons learned. Detect, Respond, and Recover help organizations discover, manage, prioritize, contain, eradicate, and recover from cybersecurity incidents, as well as perform incident reporting, notification, and other incident-related communications.
+
+Regardless of the incident response life cycle framework or model used, every organization should take incident response into consideration throughout their cybersecurity risk management activities.
+
+***
+
+3.2. Incident Response Recommendations and Considerations
+
+DE.CM (Continuous Monitoring): Assets are monitored to find anomalies, indicators of compromise, and other potentially adverse events.
+• R1: Continuous monitoring for unauthorized activity, deviations from expected activity, and changes in security posture should involve the following types of assets at all times: networks and network services; computing hardware and software, runtime environments, and their data; the physical environment; personnel activity and technology usage; and external service provider activities.
+• C1: Consider using cyber threat information with continuous monitoring to help identify potentially malicious activities that may have otherwise been considered benign.
+• R2: Tune the continuous monitoring technologies to reduce false positives and false negatives to acceptable levels.
+• R1 (DE.CM-01): Monitoring should include wired and wireless networks, network communications and flows, network services (e.g., DNS and BGP), and the presence of unauthorized or rogue networks within facilities.
+• R1 (DE.CM-03): Monitoring personnel activity and technology usage should include anomalous user activity or unusual patterns of activity, authentication and logical access attempts, and the use of deception technology.
+• R1 (DE.CM-09): Monitor email, web, file sharing, collaboration services, and other common attack vectors to detect malware, phishing, data leaks, exfiltration, and other adverse events.
+• R2 (DE.CM-09): Monitor authentication attempts to identify attacks against credentials and unauthorized credential use.
+• R4 (DE.CM-09): Monitor hardware and software, including cybersecurity protection mechanisms, for signs of tampering, failure, or compromise.
+
+DE.AE (Adverse Event Analysis): Anomalies, indicators of compromise, and other potentially adverse events are analyzed to characterize the events and detect cybersecurity incidents.
+• N1: Adverse event analysis involves studying the data on potentially adverse events collected by continuous monitoring to find possible attacks and compromises and declaring when an incident has occurred so as to initiate incident response activities.
+• R1: The volume of potentially adverse events to be analyzed is generally quite high, so organizations should rely on technical solutions that filter large event datasets down to a subset that is suitable for human viewing and analysis.
+• R2: Organizations should strive to find incidents earlier in the attack life cycle and take a proactive approach to incident detection and response.
+• R1 (DE.AE-02): Use tools (e.g., security information and event management [SIEM]; security orchestration, automation, and response [SOAR]) to continuously monitor log events for known malicious and suspicious activity and to generate reports on their findings.
+• R2 (DE.AE-02): Utilize up-to-date CTI in log analysis tools to improve detection accuracy and characterize threat actors, their methods, and indicators of compromise.
+• R1 (DE.AE-03): Constantly transfer the log data generated by other sources to a relatively small number of log servers.
+• R2 (DE.AE-03): Use event correlation technology (e.g., SIEM, SOAR) to gather pieces of related data captured by multiple sources.
+• R1 (DE.AE-08): Apply incident criteria to known and assumed characteristics of analyzed activity, and consider known false positives to determine whether an incident should be declared.
+
+RS.MA (Incident Management): Responses to detected cybersecurity incidents are managed.
+• N1: Incident management involves overseeing responses to all incidents and shifting priorities and resources as needed. Evaluating the overall risk from an incident and applying the appropriate prioritization are perhaps the most critical decision points in the incident response process.
+• R1: Because of resource limitations, incidents should not be handled on a first-come, first-served basis.
+• R2: Incident triage, prioritization, escalation, and elevation and decisions regarding when to initiate recovery processes should all be based on a set of risk evaluation factors. This set can range from simple to incredibly complex, depending on the needs and maturity of an organization.
+• R1 (RS.MA-02): Perform a preliminary review of a new incident report to verify that a cybersecurity incident has occurred, then estimate the severity of the incident and the level of urgency needed to respond to it.
+• R3 (RS.MA-03): Select incident response strategies for active incidents by balancing the need to quickly recover from an incident with the need to observe the attacker or conduct a more thorough investigation. Every response strategy decision has trade-offs. For example, a strategy that supports observing the attacker’s behavior or conducting a more thorough investigation may be at odds with the need to quickly return to normal operations.
+• R1 (RS.MA-05): Apply incident recovery criteria to known and assumed characteristics of the incident to determine when an incident’s recovery processes should be initiated.
+
+RS.AN (Incident Analysis): Investigations are conducted to ensure effective response and support forensics and recovery activities.
+• N1: The Incident Analysis Category focuses on investigating, determining, and documenting what has happened during an incident, as well as how and why it happened.
+• R1 (RS.AN-03): Determine the sequence of events that have occurred during the incident and which assets and resources were involved in each of those events.
+• R2 (RS.AN-03): Attempt to determine what vulnerabilities, threats, and threat actors were directly or indirectly involved in the incident.
+• R3 (RS.AN-03): Analyze the incident to find the underlying or systemic root causes.
+• R1 (RS.AN-06): Safeguard the confidentiality and integrity of incident response records, and ensure that only authorized personnel have access.
+• R1 (RS.AN-07): Collect and retain evidence from an incident in accordance with the organization’s evidence preservation procedures and data retention policies, and consider factors such as the possibility of prosecution, and the cost of retaining the data and the hardware and software needed to access the data in the future.
+• R1 (RS.AN-08): Look for indicators of compromise, evidence of persistence, and other signs of an incident on both the assets known to be targeted and other potential targets. Skipping this activity or performing it in a superficial way may cause underestimation of the incident’s magnitude, thus allowing the incident to continue indefinitely on other targets without the organization’s knowledge or monitoring.
+
+RS.CO (Incident Response Reporting and Communication): Response activities are coordinated with internal and external stakeholders, as required by laws, regulations, or policies.
+• N1: Incident response reporting and communication activities tend to fall into four categories: Incident coordination, Incident notification, Public communication, and Incident information sharing.
+• R3 (RS.CO-02): Perform notifications in compliance with the current incident notification-related laws and regulations that pertain to the organization’s sectors, geographic locations, customer locations, and any other characteristics that apply to the organization.
+• R1 (RS.CO-03): Securely share information with stakeholders consistent with the organization’s response plans and information sharing agreements, including contracts with suppliers.
+
+RS.MI (Incident Mitigation): Activities are performed to prevent expansion of an event and mitigate its effects.
+• N1: Containment refers to preventing the expansion of an incident. Containment can prevent additional damage and avoid overwhelming the organization’s resources. Most incidents require some form of containment.
+• C1 (RS.MI-01): Consider configuring cybersecurity technologies (e.g., antivirus software) and the cybersecurity features of other technologies (e.g., operating systems, network infrastructure devices) to automatically perform some containment actions, like quarantining malware, transferring a compromised endpoint to an isolated remediation network, or halting the execution of an infected container.
+• R1 (RS.MI-01): Allow incident handlers to manually select and perform containment actions instead of or in addition to automated containment measures.
+• N1 (RS.MI-02): Eradication refers to mitigating an incident’s effects. After containment, eradication may be necessary to eliminate persistence mechanisms and entry points, such as deleting malware, disabling breached user accounts, and identifying and mitigating all exploited vulnerabilities.
+• R1 (RS.MI-02): Identify all affected hosts and services within the organization so that all flaws and weaknesses can be remediated.
+
+RC (Recover): Assets and operations affected by a cybersecurity incident are restored.
+• N1: During incident recovery, personnel restore systems to normal operations, confirm that the systems are functioning normally, and (if applicable) remediate vulnerabilities to prevent similar incidents.
+• N2: Recovery operations include restoring systems from clean backups, rebuilding systems, replacing compromised files with clean versions, installing patches, changing passwords, and tightening security controls. In intrusions where the threat actor is highly sophisticated and the full scope of their tactics is not revealed, it may be necessary to go as far as replacing the hardware (e.g., bare metal) of all of the compromised systems.
+• R1 (RC.RP-03): Check restoration assets for indicators of compromise, file corruption, and other integrity issues before use.
+• R1 (RC.RP-05): Check restored assets for indicators of compromise, and remediate the root causes of the incident before production use.
+• R2 (RC.RP-05): Verify the correctness and adequacy of the restoration actions taken before putting a restored system online.

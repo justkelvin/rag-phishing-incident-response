@@ -1,0 +1,339 @@
+TITLE: Small organisations guide to cyber security
+ORGANIZATION: National Cyber Security Centre (NCSC)
+URL: https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security
+SOURCE_TYPE: Government Cybersecurity Guidance
+YEAR_OR_LAST_UPDATED: 2025
+TOPIC_TAGS: small business cybersecurity, data backup, device security, password security, two-step verification, phishing, passkeys, UK NCSC
+
+CONTENT:
+Small organisations guide to cyber security
+Protect your business with the NCSC’s cyber security tips on backups, protecting your devices and accounts, and spotting scams.
+
+Pages
+Small organisations guide to cyber security
+1. Backing up your data
+2. Protecting your devices
+3. Secure your email
+4. Secure your important online accounts
+5. Spotting cyber attacks
+Page 1 of 6
+
+
+There are 5.5 million small organisations in the UK with between 0 and 49 employees. And while we’re all familiar with the high-profile cyber attacks on M&S and Jaguar Land Rover, small businesses are just as likely to experience online crime as larger ones.
+
+5.5m
+small organisations in the UK
+
+In other words, if you think your business is too small to be a target, think again. In fact, 1 in 2 small businesses suffer a cyber incident every year.
+
+50%
+of small businesses suffer a cyber incident every year
+
+By working through the recommendations in this guidance - many of which can be completed in as little as 5 minutes - you’re much less likely to suffer a cyber attack. You don’t need to be a technical expert, and it could save you time, money, and even your organisation’s reputation.
+
+Finally, don’t leave the responsibility for cyber security with a single person. Every member of the team should realise that cyber security is everyone’s business.
+
+1. Backing up your data
+Most organisations in the UK rely on digital technology to function. This is why you should make a copy (also known as a backup) of all the data that your business needs to operate. This could include your website, emails, invoicing, documents, presentations, contacts and customer information.
+
+If you lose access to your data, you can restore a copy of it from the backup. This can either be stored online (using services like iCloud, Google Drive and OneDrive) or on an external device like a USB stick or external hard drive.
+
+How might you lose access to your data?
+A ransomware attack (or other type of virus) may ‘lock’ your data so you can’t access it
+Your device might be lost, stolen, or stop working
+You might have a new device and need to copy existing data on to it
+Backing up using online storage
+You can back up your data to the internet (also known as ‘the cloud’) if you have reliable internet access. Most providers offer limited free storage, and large amounts of additional storage can be purchased at low cost.
+
+Below we've provided links that give specific instructions about how to back up your data online.
+
+
+Show All
+
+For iPhone / Apple users
+Show
+
+For Google users
+Show
+
+For Microsoft users
+Show
+Backing up using a storage device
+You should back up your data using an external storage device (such as a USB stick or an external hard drive) if you don’t have a reliable internet connection.
+
+Note that you’ll also have to keep the storage device safe in a secure location. The device should not stay connected to your device when not in use, as some viruses will also affect devices that are connected to an infected computer.   
+
+Below we've provided links that give specific instructions about how to back up your data to a storage device.
+
+Google: Transfer files between your Windows/Mac/Chromebook & Android device
+Apple Back up to macOS, Back up your files with Time Machine
+Windows: Back up and restore your PC
+Tip
+To be extra safe, consider using online and a storage device to create two backups, in case one of them is lost or stolen, or if the storage device fails. You should protect your online backups by turning on 2-step verification (2SV).
+
+Restoring backups
+Once you've made your backup, it's important you know how to restore it, and to check that it contains all your important data.
+
+Google: Restore data on your Android device
+Apple: Restore your iPhone, iPad or iPod touch from a backup
+Windows: Back up and restore in Windows
+
+
+Page 3 of 6
+
+2. Protecting your devices
+Phones, laptops and tablets hold important business information. If a criminal accesses these (or any of your business’s shared devices such as tablets used for bookings or meetings), they could:
+
+view your own (or your customers’) private information
+change your passwords and take over critical accounts
+cause financial or reputational damage to your business
+make purchases using your online accounts 
+This is why it’s important to lock down access to all devices, including any personal devices that your staff use for work purposes. Think of it like locking your front door. It won’t stop every threat, but it makes most attacks much harder.
+
+It’s especially important for phones and tablets, as these often leave the office environment and so are more likely to be lost or stolen. 
+
+Controlling who can access your devices
+Use a 6-digit PIN or a strong password to prevent unauthorised people accessing your device when you turn it on (or unlock it). Better still, use fingerprint or face recognition, although if you’re sharing devices, you’ll need to set a PIN/password as well (so that other people can unlock the device). 
+
+Below we've provided links that give specific instructions about setting PINs, passwords and fingerprint/face recognition. If your device isn’t listed, check the support area on the manufacturer's official website.
+
+Google: Change or set your password, Using face unlock, Using fingerprint
+Apple: Set a passcode on iPhone, Change login password on Mac, 
+Windows: Change or reset your password in Windows, Using face or fingerprint recognition  (Windows Hello)
+Tips for choosing a good PIN/password:
+Create a different 6-digit PIN/password for each device, don’t use the same one.  
+Avoid guessable PINs like 123456 or 000000. 
+If your device comes with a default password, make sure you change it. 
+Avoid common passwords that criminals will try (like password or abcd1234). If you’re already using one of these passwords, you should change it as soon as possible. 
+Don’t base PINs or passwords on personal information (like dates of birth, pets names, members of your family, etc).
+You can write your PIN or password down, provided you keep it safe and out of sight.
+A good way to make your password difficult to crack is by combining three random words to create a password (for example fishapplesing)
+Keeping your devices up to date
+Viruses and other types of malware (such as ransomware) can harm your organisation’s devices, and the data stored on them. The best way to protect your organisation from viruses is to keep all your devices up to date, including the software and apps that they use. 
+
+Updating can improve performance, add new features, and most importantly, fixes bugs in software that criminals could use to hack your device. Below we've provided links that give specific instructions about updating your devices. If your device isn’t listed, check the support area on the manufacturer's official website.
+
+Google: Check and update your Android version
+Apple: Update macOS, Update your iPhone or iPad
+Windows: Install Windows Updates
+Updating your devices may take some time and requires a reliable internet connection, so it’s best to do this at a location where you can access wifi and keep your device plugged in.
+
+Note
+If your phone, laptop or computer is no longer supported, you should replace it with a more up-to-date model. You don’t need the latest model, just something that still receives updates. If you do decide to replace your device, please refer to the NCSC’s guidance on buying and selling devices.
+
+Keeping your apps up to date
+Apps that are out of date (ie no longer supported by the manufacturer) could include bugs that a criminal could exploit to hack your device. Fortunately, it’s simple to set your device to update apps automatically, so they are kept up-to-date without you having to check. 
+
+Google: Updating apps on Android (Google Play)
+Apple: Updating apps on iPhone, iPad and iMac
+Windows: Updating apps on Windows (Microsoft Store) 
+Deleting out-of-date apps
+If there are apps or software on your devices that you no longer use, you should delete them. This will also save storage and can improve how your device performs. If you use apps or software that no longer receive updates, you should find an alternative that is supported, as using an unsupported app leaves you at risk. 
+
+Warning
+Only download apps from official stores or websites. Apps from your devices built-in store are vetted before they're released, so they can be checked for security issues.
+
+Below we've provided links that give specific instructions about deleting apps. 
+
+Google: Delete apps on your Android device
+Apple: Uninstall an app on Mac, Delete apps from iPad, Delete apps from iPhone 
+Windows: Remove apps and programs in Windows
+Keep your web browsers up to date
+As with apps, an out-of-date web browser can include bugs that a criminal could use to  hack your device. Most browsers are set to automatically update, but some require you to reopen them before the update is applied. 
+
+You can use the NCSC’s Check your web browser tool to check you’re using the most up to date version. It works with all popular browsers including Google Chrome, Microsoft Edge, Safari and Mozilla Firefox. Simply click on the link below using the browser you want to test. 
+
+Access the NCSC’s ‘Check your web browser’ tool
+
+Check your antivirus and firewall
+Antivirus software stops computer viruses from harming your devices, whilst a firewall blocks unwanted connections (usually from the internet) from reaching your device. Modern devices have antivirus and firewall software built in (and turned on by default), but you should still check these are both switched on in case a previous user has turned them off.   
+
+Apple: Turn on firewall connection
+Windows: Configure Windows firewall, Windows Security App (Virus Protection)
+Note
+Apple devices contain built-in virus protection which is already turned on. Similarly, you don’t need antivirus on your smartphone, provided that you only install ‘official’ apps (from sites like Google Play and Apple’s App Store).
+
+3. Secure your email
+If a criminal hacks into your business email account, they could:
+
+access private information about you (including your banking details)
+post emails and messages pretending to be from you (and use this to trick other people)
+reset all your other account passwords (and get access to all your other online accounts)
+Business emails also qualify as data, so you must protect your account as part of your GDPR obligations. 
+
+Use a strong and unique password
+Always use a strong and separate password to access your email account. That is, use a password that you don’t use for any of your other accounts, either at home or at work. If you've used the same password across different accounts, cyber criminals only need one password to access all your accounts. Refer to the section above for tips on creating strong passwords.
+
+If you have re-used your email password across other accounts, change your email password as soon as possible. Below we've provided links that give specific instructions about changing email passwords.
+
+Change your password in Outlook  
+Google: Change or reset your password 
+Change your Apple Account password 
+Reset or change your Yahoo password  
+Change or reset your BT Email password
+Use a password manager
+Creating different passwords for all of your important accounts  - and remembering them  - is difficult. This is why the NCSC recommend you save your passwords to your device/browser, or use a password manager. Password managers can also help you to create new passwords, and to create and store passkeys (a new alternative to passwords).
+
+Saving passwords on your device
+If your team all use the same types of device (for instance, all iPhones, or all Android phones), then using the password managers that are built into your device is a good option. As with all passwords, your ‘master password’ should be unique, strong, and not be based on any personal info.
+
+Apple: Managing passwords across devices
+Manage your saved passwords in Android or Chrome  
+Saving passwords in your browser
+If you use a browser to access most of your online work accounts, then browser-based password managers that are built into all popular browsers (such as Chrome, Safari and Edge) are a good option. They remember and ‘auto-fill’ your passwords, meaning you can log in with a single click. 
+
+Manage passwords in Chrome
+Fill in personal information in Safari
+Save or forget passwords in Edge
+Using a password manager app
+If you use different browsers to access your work accounts, and perhaps even different types of devices (such as laptops and phones), then using a ‘password manager app’ is a good option. These apps can synchronise your passwords across different devices. Many password manager apps will also provide extra features, such as generating strong passwords for you. You can use trusted sites online to find a password manager that’s right for you. Remember, if you're downloading a password manager app, make sure it's from an official app store.  
+
+Turn on 2-step verification for email
+Turning on 2-step verification (or 2SV) is one of the most effective ways to protect your email (and other accounts) from criminals. 2SV, which is also known as two-factor authentication, keeps cyber criminals out of your accounts even if they know your passwords. 
+
+When you set up 2SV, you’ll normally be sent a PIN or code, often by SMS or email. You then need to enter this PIN to prove that it's really you (since it’s presumed only you - and not the cyber criminal) can access your phone or email.   
+
+Below we've provided links that give specific instructions about turning on 2SV for your email passwords.
+
+Microsoft Outlook  
+Google Gmail 
+Apple iCloud  
+Yahoo  
+BT 
+Note
+There are different types of 2SV available - including using ‘authenticator apps’ or backup codes - which you should consider (for instance, if you’ve lost your phone). For more details refer to the NCSC’s guidance on setting up 2-step verification.
+
+Use a passkey for your email
+Passkeys provide a simple way of signing into your digital accounts that’s more secure than using passwords or 2SV. If you use passkeys, you don’t need to remember your passwords for all the accounts you regularly access, as your device will remember them for you. 
+
+There are a number of good reasons to use passkeys (which are explained in this NCSC blog about passkeys), but the main reasons are:
+
+they are faster and simpler: using a passkey simply involves unlocking your device
+they are more secure: you can’t be tricked into sharing your passkey with a criminal  
+they can’t be re-used: your device will create a strong and unique passkey for every account you set up, so criminals can’t guess them, or try the same passkey on different accounts 
+For instructions on how to use passkeys for your email accounts, please refer to the following links:
+
+Microsoft Outlook: Signing it with a passkey
+Google Gmail: Sign in with a passkey instead of a password
+Yahoo Mail: Create a passkey
+
+
+4. Secure your important online accounts
+Once you've secured your email, you should check all the other online accounts your business relies on, especially those that store customer or staff information, or would cause serious disruptions if stolen.
+
+This might include:
+
+banking and finances
+HR and payroll
+social media (Instagram, Facebook, X, LinkedIn)
+online storage (Google Drive, OneDrive, iCloud)
+your company website (and domain hosting if that is a separate account)
+point of sale (POS) software
+Use strong passwords for important accounts
+As with your email account, you should make sure that all your online accounts are protected using a strong password that you don’t use for any of your other accounts. Refer to the previous section for tips on creating strong passwords, and on using a password manager.
+
+If you have re-used any of your passwords across business-critical accounts, you should change them as soon as possible. Below we've provided links that give specific instructions about changing passwords for common accounts.
+
+Update your online storage passwords
+Google Cloud 
+Microsoft OneDrive
+Apple iCloud
+Update your social media passwords
+Instagram 
+Facebook 
+X / Twitter 
+LinkedIn 
+TikTok 
+Turn on 2-step verification for important accounts
+As we explained above, turning on 2-step verification (or 2SV) is one of the most effective ways to protect your online accounts, as it prevents cyber criminals from accessing them even if they know your password. Below we've provided links that give specific instructions about turning on 2SV for common products. You can find instructions for other products on their official support websites.
+
+Turn on 2SV for social media
+Instagram
+Facebook
+X (formerly Twitter)
+LinkedIn
+TikTok
+Turn on 2SV for other accounts
+Microsoft Account
+Google Account
+Amazon Account
+Apple ID
+WhatsApp
+PayPal
+Ring
+Using passkeys for important accounts
+Passkeys are still a relatively new technology, but many popular websites, apps and organisations (such as Ebay, LinkedIn, Amazon, PayPal and WhatsApp) are adding passkey support all the time. You can check which services support passkeys by visiting this WhoSupportsPasskeys website.
+
+Removing unnecessary user accounts
+Over time, your business may have created accounts for staff, suppliers or contractors, across tools like email, cloud storage, social media and finance systems. When people leave or no longer need access, those accounts often stay active without anyone noticing, so are more likely to have outdated passwords and security settings. For this reason, you should remove or disable the accounts you no longer use.  
+
+Below we've provided links that give specific instructions about removing common accounts. For services related to your business's website, banking and finance, HR and payroll, point of sale, and payment, visit their official website for guidance on removing or disabling users.
+
+Remove online storage accounts
+Google Cloud 
+Microsoft OneDrive 
+Apple iCloud 
+Remove social media accounts
+Facebook 
+X / Twitter 
+LinkedIn 
+Tip
+Staff come and go, and people’s roles change. Make it a habit to review who has access to important accounts every few months, and remove anyone who no longer needs it. 
+
+Create separate user and administrator accounts for laptops/desktops
+Most laptops, PCs and Macs come with one main account, usually an administrator, that you use when logging in. That account can install apps, change settings and control the whole device.
+
+If you're using this administrator account when you suffer a cyber attack, a criminal could take full control of your device and accounts, and even lock you out. For this reason, you should create an additional standard user account, and use this for all your day-to-day work.
+
+By using a standard user account for everyday tasks (and reserving administrator access only when needed) you reduce the risk of serious harm. We’ve included links below that explain how to create additional user accounts for Windows and Mac devices. Note that you must be logged in as administrator to add standard accounts. 
+
+Microsoft: Manage user accounts in Windows
+Apple: Add a user on MAC
+
+
+5. Spotting cyber attacks
+Cyber attacks often start quietly, and might include:
+
+unusual emails in your inbox
+customers receiving emails from you that you’ve not sent 
+a login alert you don’t recognise
+a device behaving slowly or unexpectedly
+unauthorised payments leaving your account
+Spotting phishing scams
+85%
+of cyber attacks against businesses start with a scam email
+
+Phishing is when scammers use fake emails, texts or calls to trick people into handing over sensitive information or transferring money. Phishing is often the means by which cyber criminals access your accounts or devices, and they might try to get:
+
+login or bank details
+access to sensitive business details, or your customers' details
+access to your email (from which they can gain control of all your other accounts)
+Many phishing messages look convincing. They might pretend to be from someone you know or trust (like a bank, or a part of government), and pressure you into acting fast. They will often contain links to websites controlled by criminals, which may download a virus onto your computer, or steal your login/bank details.
+
+The following example of a phishing email includes a number of tell-tale signs that suggests the email might be suspicious.
+
+a screenshot of a new tax calculation letter
+Misspelled email addresses
+Unexpected attachments
+Generic greetings like ‘Dear valued customer’
+Links that direct you to unknown sites
+Spelling and grammar mistakes
+Poor quality or strange-looking logos
+If you have any doubts about a message, contact the organisation directly. Don’t use the numbers or links in the message – use the details from their official website. If you think you’ve clicked on a suspicious message, or you’ve been tricked into sharing your password (or other personal information), don’t panic. Read the NCSC’s phishing advice on steps to take to protect yourself, and follow the appropriate steps. You can also report suspicious messages to the NCSC. 
+
+Think about what you share online
+Consider what information is on your organisation's website and social media pages. What do your website visitors need to know, and what detail is unnecessary (but could be useful for criminals). You can reduce the likelihood of receiving scam messages by removing any content that’s not essential to your business. This could include:
+
+staff profiles or biographies
+blogs that reveal personal information
+finance contents or details about any third party you use
+social media posts or links to outdated connections on platforms such as LinkedIn
+You and your staff should understand how sharing personal information can affect your organisation, and where necessary you should review your privacy settings within your social media accounts. Where possible, use separate business and personal accounts for social media. If you use personal social media for business, treat it like a business account, which means:
+
+review what it reveals publicly
+apply the same caution you would for business channels
+control who is allowed to post on your behalf
+ensure that staff who leave (or change roles) no longer have access
+
+Plan for cyber attacks
+Learning to recognise the signs of an attack early - and knowing how to respond - can stop a small issue becoming a major one. If the worse happens and a cyber attack gets through, having a plan means you can act fast, stay in control, and recover quicker. Just like you know what to do if there’s a fire, your business should have a cyber attack plan in place that will define who does what (and when) if something goes wrong.

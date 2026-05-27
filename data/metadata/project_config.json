@@ -1,0 +1,19 @@
+{
+    "project_title": "A Retrieval-Augmented Generation System for Phishing Incident Response Guidance in Small and Mid-Sized Organizations",
+    "domain": "Cybersecurity",
+    "topic": "Phishing incident response guidance for small and mid-sized organizations",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "generation_model": "models/gemma-4-26b-a4b-it",
+    "vector_store": "ChromaDB",
+    "retrieval_method": "Dense vector similarity search",
+    "top_k": 3,
+    "chunk_size": 700,
+    "chunk_overlap": 120,
+    "evaluation_dimensions": [
+        "Context relevance",
+        "Answer relevance",
+        "Faithfulness"
+    ],
+    "primary_llm_provider": "Google AI Studio / Gemini API",
+    "primary_llm_family": "Gemma if available; otherwise selected generation-capable model"
+}

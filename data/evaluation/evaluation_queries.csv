@@ -1,0 +1,11 @@
+query_id,query,category
+Q1,What should we do after an employee clicks a phishing link?,Initial phishing response
+Q2,How should a small company respond to credential theft after a phishing email?,Credential compromise
+Q3,How should we handle spear-phishing attempts against executives?,Spear phishing
+Q4,What evidence should be preserved during a phishing incident investigation?,Evidence preservation
+Q5,How should users report suspected phishing emails inside an organization?,User reporting
+Q6,What should an administrator do when a Microsoft 365 mailbox is compromised?,Microsoft 365 compromise
+Q7,What steps should be taken to secure a compromised Google Workspace account?,Google Workspace compromise
+Q8,What should be included in a phishing incident response playbook for a small business?,Incident response planning
+Q9,When should customers or affected parties be notified after a phishing-related data compromise?,Customer notification
+Q10,What practical controls can reduce phishing risk for small and mid-sized organizations?,SME phishing prevention
